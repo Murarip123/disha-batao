@@ -138,6 +138,7 @@ footer strong{color:#edc66f}
       <h3>वधू का विवरण</h3>
       <input name="brideName" placeholder="वधू का पूरा नाम" required>
       <input name="brideDob" type="date" required>
+      <input name="brideTime" type="time" required> 
       <input name="bridePlace" id="bridePlace" placeholder="वधू का जन्म स्थान खोजें" autocomplete="off" required>
 <div id="bridePlaceResults"></div>
       
@@ -428,6 +429,7 @@ function addPlaceSearch(inputId, resultsId) {
 addPlaceSearch("groomPlace", "groomPlaceResults");
 addPlaceSearch("bridePlace", "bridePlaceResults");
 addPlaceSearch("consultPlace", "consultPlaceResults");
+ 
 </script>
 </body>
 </html>
