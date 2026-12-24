@@ -115,7 +115,8 @@ footer strong{color:#edc66f}
       <input name="name" placeholder="पूरा नाम" required>
       <input name="dob" type="date" required>
       <input name="time" type="time" required>
-      <input name="place" placeholder="जन्म स्थान (शहर, राज्य)" required>
+      <input name="place" id="birthPlace" placeholder="जन्म स्थान लिखें (शहर, गाँव)" autocomplete="off" required>
+<div id="birthPlaceResults"></div>
       <input name="question" placeholder="आपका ज्योतिषीय प्रश्न">
       <button class="btn" type="submit">आवेदन करें</button>
     </form>
@@ -290,6 +291,68 @@ document.getElementById("adminLogoutBtn").addEventListener("click", async () => 
   document.getElementById("adminPanel").style.display = "none";
   document.getElementById("adminMessage").textContent = "Logout सफल हुआ।";
 });
+ // Worldwide Birth Place Search
+const birthPlace = document.getElementById("birthPlace");
+const birthResults = document.getElementById("birthPlaceResults");
+
+let placeTimer;
+
+if (birthPlace && birthResults) {
+  birthPlace.addEventListener("input", function () {
+    clearTimeout(placeTimer);
+
+    const query = this.value.trim();
+    birthResults.innerHTML = "";
+
+    if (query.length < 2) return;
+
+    placeTimer = setTimeout(async () => {
+      try {
+        const response = await fetch(
+          "https://photon.komoot.io/api/?q=" +
+          encodeURIComponent(query) + "&limit=8"
+        );
+
+        const data = await response.json();
+        birthResults.innerHTML = "";
+
+        data.features.forEach(item => {
+          const p = item.properties;
+          const city = p.city || p.name || "";
+          const district = p.district || "";
+          const state = p.state || "";
+          const country = p.country || "";
+
+          const parts = [...new Set(
+            [city, district, state, country].filter(Boolean)
+          )];
+
+          const fullPlace = parts.join(", ");
+          if (!fullPlace) return;
+
+          const option = document.createElement("div");
+          option.textContent = fullPlace;
+          option.style.cssText =
+            "padding:12px;border-bottom:1px solid #ccc;cursor:pointer;background:white;color:#222;";
+
+          option.addEventListener("click", () => {
+            birthPlace.value = fullPlace;
+            birthPlace.dataset.lat = item.geometry.coordinates[1];
+            birthPlace.dataset.lon = item.geometry.coordinates[0];
+            birthPlace.dataset.district = district;
+            birthPlace.dataset.state = state;
+            birthPlace.dataset.country = country;
+            birthResults.innerHTML = "";
+          });
+
+          birthResults.appendChild(option);
+        });
+      } catch (error) {
+        birthResults.textContent = "स्थान खोजने में समस्या हुई। दोबारा प्रयास करें।";
+      }
+    }, 400);
+  });
+}
 </script>
 </body>
 </html>
