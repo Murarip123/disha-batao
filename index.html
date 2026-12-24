@@ -1,47 +1,129 @@
+ 
 <!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08182f">
 <title>Disha Batao | Mantra Vaidik Seva</title>
+<meta name="description" content="वैदिक ज्योतिष, जन्म कुंडली, विवाह मिलान, वास्तु, रत्न परामर्श एवं ऑनलाइन पूजा-अनुष्ठान।">
 <style>
-body{
-  margin:0;
-  background:#08182f;
-  color:white;
-  font-family:Arial,sans-serif;
-  text-align:center;
-}
-header{
-  padding:40px 15px;
-  border-bottom:2px solid #d4af37;
-}
-h1{color:#f5cc70;font-size:38px;margin:10px}
-h2{color:#f5cc70}
-section{padding:20px}
-article{
-  background:#142c49;
-  border:1px solid #d4af37;
-  border-radius:16px;
-  padding:18px;
-  margin:12px 0;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#08182f;color:#fff;font-family:Arial,sans-serif}
+header{padding:18px 16px;text-align:center;background:#0c203d;border-bottom:1px solid #b9954b}
+.logo{width:155px;max-width:65%;height:auto}
+.brand{color:#edc66f;font-size:14px;letter-spacing:2px;margin-top:5px}
+nav{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;padding:15px 8px;background:#102747}
+nav a{color:#fff;text-decoration:none;font-size:14px}
+.hero{padding:65px 20px 55px;text-align:center;background:linear-gradient(145deg,#10294b,#08182f)}
+.hero small{color:#edc66f;letter-spacing:2px}
+.hero h1{font-size:36px;line-height:1.25;margin:18px auto;color:#f4d58e}
+.hero p{max-width:650px;margin:0 auto 25px;color:#e0e6ef;line-height:1.8}
+.btn{display:inline-block;padding:13px 23px;border-radius:30px;background:#d6ad58;color:#101b2d;text-decoration:none;font-weight:bold;margin:6px}
+.btn-outline{border:1px solid #d6ad58;background:transparent;color:#f4d58e}
+section{padding:48px 18px;max-width:1050px;margin:auto}
+.section-title{text-align:center;color:#f4d58e;font-size:27px;margin:0 0 12px}
+.sub{text-align:center;color:#c7d0df;line-height:1.7;margin:0 auto 28px;max-width:650px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#112b4b;border:1px solid #8e713e;border-radius:15px;padding:23px 18px;text-align:center}
+.card .symbol{font-size:30px}
+.card h3{color:#f4d58e;margin:12px 0}
+.card p{color:#d5dce7;font-size:14px;line-height:1.7}
+.about{background:#102747;border-radius:18px;padding:28px;text-align:center;line-height:1.9}
+.about h2{color:#f4d58e}
+.contact{text-align:center;background:#102747;border-radius:18px;padding:30px 18px}
+footer{text-align:center;padding:25px 15px;background:#061326;color:#cbd3df;font-size:13px;line-height:1.8}
+footer strong{color:#edc66f}
+@media(max-width:480px){
+.hero{padding:48px 17px}
+.hero h1{font-size:29px}
+section{padding:38px 15px}
+nav{gap:13px}
 }
 </style>
 </head>
 <body>
+
 <header>
-<img src="file_00000000f7b49211a7011a56a014a0e5.png" alt="Disha Batao – Mantra Vaidik Seva" style="width:180px;max-width:100%;height:auto;">
-<h1>Disha Batao</h1>
-https://murarip123.github.io/disha-batao/
+<img class="logo" src="file_00000000f7b49211a7011a56a014a0e5.png" alt="Disha Batao Mantra Vaidik Seva">
+<div class="brand">MANTRA VAIDIK SEVA</div>
 </header>
-<section>
-<h2>वैदिक ज्योतिष एवं धार्मिक सेवाएँ</h2>
-<p>जीवन के प्रश्नों का ज्योतिषीय मार्गदर्शन</p>
-<article>जन्म कुंडली एवं ज्योतिष परामर्श</article>
-<article>विवाह गुण मिलान</article>
-<article>वास्तु एवं रत्न परामर्श</article>
-<article>पूजा एवं अनुष्ठान बुकिंग</article>
-<article>श्रीमद्भागवत कथा</article>
+
+<nav>
+<a href="#home">होम</a>
+<a href="#services">हमारी सेवाएँ</a>
+<a href="#about">हमारे बारे में</a>
+<a href="#contact">संपर्क</a>
+</nav>
+
+<div class="hero" id="home">
+<small>आपका स्वागत है</small>
+<h1>जीवन की सही दिशा,<br>वैदिक ज्योतिष के साथ</h1>
+<p>Disha Batao के माध्यम से पाएँ जन्म कुंडली, विवाह मिलान, वास्तु, रत्न एवं धार्मिक अनुष्ठानों के लिए मार्गदर्शन।</p>
+<a class="btn" href="#services">हमारी सेवाएँ देखें</a>
+<a class="btn btn-outline" href="https://wa.me/919201818189">WhatsApp संपर्क</a>
+</div>
+
+<section id="services">
+<h2 class="section-title">हमारी प्रमुख सेवाएँ</h2>
+<p class="sub">वैदिक परंपरा एवं शास्त्रीय पद्धति पर आधारित ज्योतिषीय और धार्मिक सेवाएँ।</p>
+<div class="grid">
+<div class="card">
+<div class="symbol">🔯</div>
+<h3>जन्म कुंडली</h3>
+<p>जन्म विवरण के आधार पर कुंडली अध्ययन एवं ज्योतिषीय मार्गदर्शन।</p>
+</div>
+<div class="card">
+<div class="symbol">💍</div>
+<h3>विवाह गुण मिलान</h3>
+<p>विवाह संबंधी कुंडली मिलान एवं पारंपरिक ज्योतिषीय परामर्श।</p>
+</div>
+<div class="card">
+<div class="symbol">🏡</div>
+<h3>वास्तु परामर्श</h3>
+<p>घर, दुकान एवं कार्यस्थल के लिए वास्तु संबंधी मार्गदर्शन।</p>
+</div>
+<div class="card">
+<div class="symbol">💎</div>
+<h3>रत्न परामर्श</h3>
+<p>ज्योतिषीय विचार के आधार पर रत्न संबंधी परामर्श।</p>
+</div>
+<div class="card">
+<div class="symbol">🪔</div>
+<h3>पूजा एवं अनुष्ठान</h3>
+<p>विभिन्न वैदिक पूजा, जप, हवन एवं धार्मिक अनुष्ठानों की व्यवस्था।</p>
+</div>
+<div class="card">
+<div class="symbol">📖</div>
+<h3>श्रीमद्भागवत कथा</h3>
+<p>भक्ति, ज्ञान एवं वैराग्य से परिपूर्ण श्रीमद्भागवत कथा वाचन।</p>
+</div>
+</div>
 </section>
+
+<section id="about">
+<div class="about">
+<h2>आचार्य मुरारी मोहन पाण्डेय</h2>
+<p>वैदिक ज्योतिष, धार्मिक अनुष्ठान एवं श्रीमद्भागवत कथा के माध्यम से सनातन परंपरा और आध्यात्मिक ज्ञान की सेवा।</p>
+<p><strong>Disha Batao</strong> — <strong>Mantra Vaidik Seva</strong> की एक डिजिटल पहल।</p>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2 class="section-title">हमसे संपर्क करें</h2>
+<p class="sub">ज्योतिषीय परामर्श, पूजा एवं अनुष्ठान संबंधी जानकारी के लिए संपर्क करें।</p>
+<a class="btn" href="https://wa.me/919201818189">WhatsApp पर बात करें</a>
+</div>
+</section>
+
+<footer>
+<strong>Disha Batao</strong><br>
+Mantra Vaidik Seva<br>
+वैदिक ज्योतिष एवं धार्मिक सेवाएँ<br>
+© 2026 Mantra Vaidik Seva. सर्वाधिकार सुरक्षित।
+</footer>
+
 </body>
 </html>
