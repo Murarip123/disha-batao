@@ -68,11 +68,32 @@ footer strong{color:#edc66f}
 <h2 class="heading">हमारी ज्योतिष सेवाएँ</h2>
 <p class="sub">वैदिक परंपरा एवं शास्त्रीय पद्धति पर आधारित मार्गदर्शन।</p>
 <div class="grid">
-<div class="card"><div class="symbol">🔯</div><h3>जन्म कुंडली</h3><p>जन्म विवरण के आधार पर कुंडली अध्ययन एवं ज्योतिषीय परामर्श।</p></div>
-<div class="card"><div class="symbol">💍</div><h3>विवाह गुण मिलान</h3><p>वर-वधू की कुंडली का पारंपरिक अष्टकूट मिलान।</p></div>
+
+<div class="card">
+  <div class="symbol">♎</div>
+  <h3>जन्म कुंडली</h3>
+  <p>जन्म विवरण के आधार पर कुंडली अध्ययन एवं ज्योतिषीय परामर्श</p>
+  <a class="btn" href="#kundli-form">जन्म कुंडली आवेदन करें</a>
+</div>
+ 
+
+<div class="card">
+  <div class="symbol">💑</div>
+  <h3>विवाह गुण मिलान</h3>
+  <p>वर-वधू की कुंडली का पारंपरिक अष्टकूट मिलान एवं ज्योतिषीय विश्लेषण</p>
+  <a class="btn" href="#match-form">कुंडली मिलान आवेदन करें</a>
+</div>
+ 
 <div class="card"><div class="symbol">🏡</div><h3>वास्तु परामर्श</h3><p>घर, दुकान और कार्यस्थल के लिए वास्तु मार्गदर्शन।</p></div>
 <div class="card"><div class="symbol">💎</div><h3>रत्न परामर्श</h3><p>ज्योतिषीय विचार के आधार पर रत्न संबंधी सलाह।</p></div>
-<div class="card"><div class="symbol">🧑‍🏫</div><h3>ज्योतिषी परामर्श</h3><p>अनुभवी ज्योतिषियों से निर्धारित समय के अनुसार परामर्श।</p></div>
+
+<div class="card">
+  <div class="symbol">🧑‍🏫</div>
+  <h3>ज्योतिषी परामर्श</h3>
+  <p>अपनी जन्म कुंडली दिखाकर जीवन से जुड़े प्रश्नों का समाधान एवं मार्गदर्शन प्राप्त करें।</p>
+  <a class="btn" href="#consult-form">ज्योतिषी परामर्श आवेदन करें</a>
+</div>
+ 
 <div class="card"><div class="symbol">📖</div><h3>श्रीमद्भागवत कथा</h3><p>भक्ति, ज्ञान और वैराग्य से परिपूर्ण कथा वाचन।</p></div>
 </div>
 </section>
@@ -87,7 +108,58 @@ footer strong{color:#edc66f}
 <a class="btn" href="https://wa.me/919201818189?text=Namaste%2C%20mujhe%20vivah%20kundli%20milan%20karwana%20hai.">कुंडली मिलान बुक करें</a>
 </div>
 </section>
+<section id="kundli-form">
+  <h2 class="heading">जन्म कुंडली एवं ज्योतिषीय परामर्श आवेदन</h2>
+  <div class="card">
+    <form id="birthForm">
+      <input name="name" placeholder="पूरा नाम" required>
+      <input name="dob" type="date" required>
+      <input name="time" type="time" required>
+      <input name="place" placeholder="जन्म स्थान (शहर, राज्य)" required>
+      <input name="question" placeholder="आपका ज्योतिषीय प्रश्न">
+      <button class="btn" type="submit">आवेदन करें</button>
+    </form>
+    <p>जन्म विवरण के आधार पर कुंडली अध्ययन एवं परामर्श।</p>
+  </div>
+</section>
 
+<section id="match-form">
+  <h2 class="heading">विवाह कुंडली मिलान आवेदन</h2>
+  <div class="card">
+    <form id="matchForm">
+      <h3>वर का विवरण</h3>
+      <input name="groomName" placeholder="वर का पूरा नाम" required>
+      <input name="groomDob" type="date" required>
+      <input name="groomTime" type="time" required>
+      <input name="groomPlace" placeholder="वर का जन्म स्थान" required>
+
+      <h3>वधू का विवरण</h3>
+      <input name="brideName" placeholder="वधू का पूरा नाम" required>
+      <input name="brideDob" type="date" required>
+      <input name="brideTime" type="time" required>
+      <input name="bridePlace" placeholder="वधू का जन्म स्थान" required>
+
+      <h3>संपर्क विवरण</h3>
+      <input name="mobile" type="tel" placeholder="आपका मोबाइल नंबर" required>
+      <button class="btn" type="submit">मिलान आवेदन करें</button>
+    </form>
+  </div>
+</section>
+
+<section id="consult-form">
+  <h2 class="heading">ज्योतिषीय प्रश्न एवं परामर्श</h2>
+  <div class="card">
+    <form id="consultForm">
+      <input name="name" placeholder="आपका पूरा नाम" required>
+      <input name="mobile" type="tel" placeholder="मोबाइल नंबर" required>
+      <input name="dob" type="date" required>
+      <input name="time" type="time">
+      <input name="place" placeholder="जन्म स्थान">
+      <textarea name="question" placeholder="अपना प्रश्न विस्तार से लिखें" required></textarea>
+      <button class="btn" type="submit">परामर्श आवेदन करें</button>
+    </form>
+  </div>
+</section>
 <section id="puja">
 <h2 class="heading">पूजा एवं धार्मिक अनुष्ठान</h2>
 <p class="sub">विभिन्न वैदिक पूजा, जप, हवन एवं धार्मिक अनुष्ठानों की व्यवस्था।</p>
