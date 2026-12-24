@@ -430,6 +430,77 @@ addPlaceSearch("groomPlace", "groomPlaceResults");
 addPlaceSearch("bridePlace", "bridePlaceResults");
 addPlaceSearch("consultPlace", "consultPlaceResults");
  
+// जन्म कुंडली आवेदन Firebase में सेव करें
+document.getElementById("birthForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+  const f = e.target;
+
+  try {
+    await addDoc(collection(db, "kundliRequests"), {
+      name: f.elements.name.value.trim(),
+      dob: f.elements.dob.value,
+      time: f.elements.time.value,
+      place: f.elements.place.value.trim(),
+      question: f.elements.question.value.trim(),
+      createdAt: serverTimestamp()
+    });
+    alert("जन्म कुंडली आवेदन सफलतापूर्वक भेज दिया गया है।");
+    f.reset();
+  } catch (error) {
+    console.error(error);
+    alert("आवेदन भेजने में समस्या हुई। कृपया दोबारा प्रयास करें।");
+  }
+});
+
+// विवाह कुंडली मिलान आवेदन
+document.getElementById("matchForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+  const f = e.target;
+
+  try {
+    await addDoc(collection(db, "matchRequests"), {
+      groomName: f.elements.groomName.value.trim(),
+      groomDob: f.elements.groomDob.value,
+      groomTime: f.elements.groomTime.value,
+      groomPlace: f.elements.groomPlace.value.trim(),
+      brideName: f.elements.brideName.value.trim(),
+      brideDob: f.elements.brideDob.value,
+      brideTime: f.elements.brideTime.value,
+      bridePlace: f.elements.bridePlace.value.trim(),
+      mobile: f.elements.mobile.value.trim(),
+      createdAt: serverTimestamp()
+    });
+    alert("विवाह कुंडली मिलान आवेदन सफलतापूर्वक भेज दिया गया है।");
+    f.reset();
+  } catch (error) {
+    console.error(error);
+    alert("आवेदन भेजने में समस्या हुई। कृपया दोबारा प्रयास करें।");
+  }
+});
+
+// ज्योतिषीय परामर्श आवेदन
+document.getElementById("consultForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+  const f = e.target;
+
+  try {
+    await addDoc(collection(db, "consultRequests"), {
+      name: f.elements.name.value.trim(),
+      mobile: f.elements.mobile.value.trim(),
+      dob: f.elements.dob.value,
+      time: f.elements.time.value,
+      place: f.elements.place.value.trim(),
+      question: f.elements.question.value.trim(),
+      createdAt: serverTimestamp()
+    });
+    alert("ज्योतिषीय परामर्श आवेदन सफलतापूर्वक भेज दिया गया है।");
+    f.reset();
+  } catch (error) {
+    console.error(error);
+    alert("आवेदन भेजने में समस्या हुई। कृपया दोबारा प्रयास करें।");
+  }
+});
+
 </script>
 </body>
 </html>
