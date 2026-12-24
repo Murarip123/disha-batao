@@ -223,11 +223,27 @@ footer strong{color:#edc66f}
     <div id="adminPanel" style="display:none;">
       <h3 style="color:#f4d58e;">Admin Dashboard</h3>
       <p>स्वागत है। Admin Login सफल हुआ।</p>
-      <button id="adminLogoutBtn" class="btn" type="button">
-        Logout
-      </button>
-    </div>
-  </div>
+     <h3 style="color:#f4d58e;">आवेदन प्रबंधन</h3>
+
+<button id="loadKundliBtn" class="btn" type="button">
+जन्म कुंडली आवेदन देखें
+</button>
+
+<button id="loadMatchBtn" class="btn" type="button">
+विवाह मिलान आवेदन देखें
+</button>
+
+<button id="loadConsultBtn" class="btn" type="button">
+ज्योतिषीय परामर्श आवेदन देखें
+</button>
+
+<div id="adminRequests" style="text-align:left;margin-top:20px;">
+  <div id="requestResults" style="margin:15px 0;text-align:left;"></div>
+  <button id="adminLogoutBtn" class="btn" type="button">
+    Logout
+  </button>
+</div>
+  
  </section>
 <footer>
 <strong>Disha Batao</strong><br>
@@ -250,8 +266,12 @@ import {
 doc,
 getDoc,
 collection,
+
 addDoc,
+getDocs,
 serverTimestamp
+
+
 } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
   // TODO: Add SDKs for Firebase products that you want to use
   // https://firebase.google.com/docs/web/setup#available-libraries
