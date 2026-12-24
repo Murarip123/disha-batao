@@ -157,7 +157,8 @@ footer strong{color:#edc66f}
       <input name="mobile" type="tel" placeholder="मोबाइल नंबर" required>
       <input name="dob" type="date" required>
       <input name="time" type="time">
-      <input name="place" placeholder="जन्म स्थान">
+      <input name="place" id="consultPlace" placeholder="जन्म स्थान खोजें (शहर, गाँव)" autocomplete="off">
+<div id="consultPlaceResults"></div>
       <textarea name="question" placeholder="अपना प्रश्न विस्तार से लिखें" required></textarea>
       <button class="btn" type="submit">परामर्श आवेदन करें</button>
     </form>
@@ -423,6 +424,7 @@ function addPlaceSearch(inputId, resultsId) {
 
 addPlaceSearch("groomPlace", "groomPlaceResults");
 addPlaceSearch("bridePlace", "bridePlaceResults");
+addPlaceSearch("consultPlace", "consultPlaceResults");
 </script>
 </body>
 </html>
