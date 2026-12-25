@@ -269,6 +269,7 @@ collection,
 
 addDoc,
 getDocs,
+updateDoc,
 serverTimestamp
 
 
@@ -563,7 +564,29 @@ async function showApplications(collectionName, title) {
         line.textContent = key + " : " + String(value ?? "");
         card.appendChild(line);
       });
+const status = document.createElement("select");
+status.innerHTML = `
+  <option value="Pending">Pending</option>
+  <option value="In Progress">In Progress</option>
+  <option value="Completed">Completed</option>
+`;
+status.value = data.status || "Pending";
+status.style.cssText = "padding:10px;margin:10px 0;width:100%;";
 
+status.addEventListener("change", async () => {
+  try {
+    await updateDoc(
+      doc(db, collectionName, documentSnap.id),
+      { status: status.value }
+    );
+    alert("आवेदन की स्थिति अपडेट हो गई।");
+  } catch (error) {
+    alert("स्थिति अपडेट नहीं हुई।");
+    console.error(error);
+  }
+});
+
+card.appendChild(status);
       resultBox.appendChild(card);
     });
 
