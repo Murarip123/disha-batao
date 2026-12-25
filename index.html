@@ -117,6 +117,7 @@ footer strong{color:#edc66f}
       <input name="time" type="time" required>
       <input name="place" id="birthPlace" placeholder="जन्म स्थान लिखें (शहर, गाँव)" autocomplete="off" required>
 <div id="birthPlaceResults"></div>
+     <input name="mobile" type="tel" placeholder="मोबाइल नंबर (WhatsApp)" required>
       <input name="question" placeholder="आपका ज्योतिषीय प्रश्न">
       <button class="btn" type="submit">आवेदन करें</button>
     </form>
@@ -462,6 +463,7 @@ document.getElementById("birthForm").addEventListener("submit", async function(e
       dob: f.elements.dob.value,
       time: f.elements.time.value,
       place: f.elements.place.value.trim(),
+     mobile: f.elements.mobile.value.trim(),
       question: f.elements.question.value.trim(),
       createdAt: serverTimestamp()
     });
@@ -619,7 +621,7 @@ if (data.mobile) {
   const fullPhone = phone.length === 10 ? "91" + phone : phone;
 
   const whatsapp = document.createElement("a");
-  whatsapp.href = "https://wa.me/" + fullPhone;
+  whatsapp.href = "https://wa.me/" + fullPhone + "?text=" + encodeURIComponent("नमस्ते, आपका " + title + " का आवेदन हमें प्राप्त हुआ है। आपके आवेदन के संबंध में बात करने के लिए संपर्क कर रहे हैं। - Mantra Vaidik Seva");
   whatsapp.target = "_blank";
   whatsapp.textContent = "WhatsApp पर संपर्क करें";
   whatsapp.className = "btn";
