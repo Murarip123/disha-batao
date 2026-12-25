@@ -41,7 +41,7 @@ footer strong{color:#edc66f}.admin-card{max-width:650px;margin:auto;background:#
 <body>
 <header>
 <!-- NOTE: Replace this image filename with the actual logo filename uploaded to your GitHub repository. -->
-<img class="logo" src="file_00000000f7b49211a7011a56a014a0e5.png" alt="Disha Batao Mantra Vaidik Seva">
+<img class="logo" src="file_00000000f7b49211a7011a56a014a0e5.png" alt="Disha Batao Mantra Vaidik Seva" onerror="this.style.display='none'">
 <div class="brand">MANTRA VAIDIK SEVA</div>
 </header>
 <nav>
@@ -64,102 +64,268 @@ footer strong{color:#edc66f}.admin-card{max-width:650px;margin:auto;background:#
 <div class="card"><div class="symbol">🧑‍🏫</div><h3>ज्योतिषी परामर्श</h3><p>अपनी जन्म कुंडली दिखाकर जीवन से जुड़े प्रश्नों का समाधान एवं मार्गदर्शन प्राप्त करें।</p><a class="btn" href="#consult-form">ज्योतिषी परामर्श आवेदन करें</a></div>
 <div class="card"><div class="symbol">📖</div><h3>श्रीमद्भागवत कथा</h3><p>भक्ति, ज्ञान और वैराग्य से परिपूर्ण कथा वाचन।</p></div>
 </div></section>
-
-<section id="kundli"><h2 class="heading">कुंडली मिलान सेवा</h2>
+<section id="kundli">
+<h2 class="heading">कुंडली मिलान सेवा</h2>
 <p class="sub">विवाह से पूर्व वर-वधू के जन्म विवरण के आधार पर पारंपरिक ज्योतिषीय मिलान की सुविधा।</p>
-<div class="card"><div class="symbol">💑</div><h3>विवाह कुंडली मिलान</h3><p>अष्टकूट गुण मिलान, मांगलिक विचार तथा विवाह संबंधी ज्योतिषीय विश्लेषण के लिए संपर्क करें।</p>
-<a class="btn" href="https://wa.me/919201818189?text=Namaste%2C%20mujhe%20vivah%20kundli%20milan%20karwana%20hai.">कुंडली मिलान बुक करें</a></div></section>
-
-<section id="kundli-form"><h2 class="heading">जन्म कुंडली एवं ज्योतिषीय परामर्श आवेदन</h2><div class="card">
-<form id="birthForm">
-<input name="name" placeholder="पूरा नाम" required><input name="dob" type="date" required><input name="time" type="time" required>
-<input name="place" id="birthPlace" placeholder="जन्म स्थान लिखें (शहर, गाँव)" autocomplete="off" required><div id="birthPlaceResults" class="place-results"></div>
-<input name="mobile" type="tel" placeholder="मोबाइल नंबर (WhatsApp)" required><input name="question" placeholder="आपका ज्योतिषीय प्रश्न">
-<button class="btn" type="submit">आवेदन करें</button></form><p>जन्म विवरण के आधार पर कुंडली अध्ययन एवं परामर्श।</p>
-</div></section>
-
-<section id="match-form"><h2 class="heading">विवाह कुंडली मिलान आवेदन</h2><div class="card"><form id="matchForm">
-<h3>वर का विवरण</h3><input name="groomName" placeholder="वर का पूरा नाम" required><input name="groomDob" type="date" required><input name="groomTime" type="time" required>
-<input name="groomPlace" id="groomPlace" placeholder="वर का जन्म स्थान खोजें" autocomplete="off" required><div id="groomPlaceResults" class="place-results"></div>
-<h3>वधू का विवरण</h3><input name="brideName" placeholder="वधू का पूरा नाम" required><input name="brideDob" type="date" required><input name="brideTime" type="time" required>
-<input name="bridePlace" id="bridePlace" placeholder="वधू का जन्म स्थान खोजें" autocomplete="off" required><div id="bridePlaceResults" class="place-results"></div>
-<h3>संपर्क विवरण</h3><input name="mobile" type="tel" placeholder="आपका मोबाइल नंबर" required><button class="btn" type="submit">मिलान आवेदन करें</button>
-</form></div></section>
-
-<section id="consult-form"><h2 class="heading">ज्योतिषीय प्रश्न एवं परामर्श</h2><div class="card"><form id="consultForm">
-<input name="name" placeholder="आपका पूरा नाम" required><input name="mobile" type="tel" placeholder="मोबाइल नंबर" required>
-<input name="dob" type="date" required><input name="time" type="time">
-<input name="place" id="consultPlace" placeholder="जन्म स्थान खोजें (शहर, गाँव)" autocomplete="off"><div id="consultPlaceResults" class="place-results"></div>
-<textarea name="question" placeholder="अपना प्रश्न विस्तार से लिखें" required></textarea><button class="btn" type="submit">परामर्श आवेदन करें</button>
-</form></div></section>
-
-<section id="puja"><h2 class="heading">पूजा एवं धार्मिक अनुष्ठान</h2><p class="sub">विभिन्न वैदिक पूजा, जप, हवन एवं धार्मिक अनुष्ठानों की व्यवस्था।</p>
-<div class="grid"><div class="card"><div class="symbol">🪔</div><h3>गृह शांति पूजा</h3><p>गृह शांति एवं धार्मिक पूजन संबंधी सेवाएँ।</p></div>
-<div class="card"><div class="symbol">🔥</div><h3>हवन एवं यज्ञ</h3><p>वैदिक विधि से हवन एवं यज्ञ अनुष्ठान।</p></div>
-<div class="card"><div class="symbol">🙏</div><h3>विशेष पूजा</h3><p>विभिन्न देवी-देवताओं के पूजन एवं जप अनुष्ठान।</p></div></div></section>
-
-<section id="mall"><h2 class="heading">Puja Mall</h2><p class="sub">Mantra Vaidik Seva की अपनी धार्मिक एवं पूजन सामग्री की दुकान।</p>
-<div class="grid">
-<div class="mall"><div class="symbol">🪔</div><h3>पूजा सामग्री किट</h3><p>दैनिक पूजन के लिए आवश्यक सामग्री।</p><a href="https://wa.me/919201818189?text=Puja%20Samagri%20Kit%20ki%20jankari%20chahiye">सामान की जानकारी लें →</a></div>
-<div class="mall"><div class="symbol">🔥</div><h3>हवन सामग्री</h3><p>हवन एवं यज्ञ के लिए पूजन सामग्री।</p><a href="https://wa.me/919201818189?text=Havan%20Samagri%20ki%20jankari%20chahiye">सामान की जानकारी लें →</a></div>
-<div class="mall"><div class="symbol">📿</div><h3>रुद्राक्ष एवं माला</h3><p>जप एवं धार्मिक उपयोग की मालाएँ।</p><a href="https://wa.me/919201818189?text=Rudraksha%20aur%20Mala%20ki%20jankari%20chahiye">सामान की जानकारी लें →</a></div>
-<div class="mall"><div class="symbol">🛕</div><h3>विशेष पूजा पैकेज</h3><p>व्रत एवं विशेष अवसरों के लिए पूजन पैकेज।</p><a href="https://wa.me/919201818189?text=Vishesh%20Puja%20Package%20ki%20jankari%20chahiye">सामान की जानकारी लें →</a></div>
-</div></section>
-
-<section id="about"><div class="about"><h2>आचार्य मुरारी मोहन पाण्डेय</h2>
-<p>वैदिक ज्योतिष, धार्मिक अनुष्ठान एवं श्रीमद्भागवत कथा के माध्यम से सनातन परंपरा और आध्यात्मिक ज्ञान की सेवा।</p>
-<p><strong>Disha Batao</strong> — <strong>Mantra Vaidik Seva</strong> की डिजिटल पहल।</p></div></section>
-<section id="contact"><div class="contact"><h2 class="heading">हमसे संपर्क करें</h2>
-<p>ज्योतिषीय परामर्श, कुंडली मिलान, पूजा एवं सामग्री संबंधी जानकारी के लिए संपर्क करें।</p>
-<a class="btn" href="https://wa.me/919201818189">WhatsApp पर बात करें</a></div></section>
-
-
-<section id="astrologer-login" style="padding:30px 17px;text-align:center;">
-  <div class="admin-card">
-    <h2 style="color:#f4d58e;">ज्योतिषी Login</h2>
-    <input id="astroLoginEmail" type="email" placeholder="ज्योतिषी ईमेल" class="admin-field">
-    <input id="astroLoginPassword" type="password" placeholder="पासवर्ड" class="admin-field">
-    <button id="astroLoginBtn" class="btn" type="button">ज्योतिषी Login</button>
-    <p id="astroLoginMessage" role="status"></p>
-    <div id="astroPanel" style="display:none;text-align:left;">
-      <h3 style="color:#f4d58e;">ज्योतिषी Dashboard</h3>
-      <p id="astroWelcome"></p>
-      <div id="astroAssignedRequests"></div>
-      <button id="astroLogoutBtn" class="btn" type="button">Logout</button>
-    </div>
-  </div>
+<div class="card">
+<div class="symbol">💑</div>
+<h3>विवाह कुंडली मिलान</h3>
+<p>अष्टकूट गुण मिलान, मांगलिक विचार तथा विवाह संबंधी ज्योतिषीय विश्लेषण के लिए संपर्क करें।</p>
+<a class="btn" href="https://wa.me/919201818189?text=Namaste%2C%20mujhe%20vivah%20kundli%20milan%20karwana%20hai.">कुंडली मिलान बुक करें</a>
+</div>
 </section>
 
-<section id="admin-login" style="padding:30px 17px;text-align:center;"><div class="admin-card">
+<section id="kundli-form">
+<h2 class="heading">जन्म कुंडली एवं ज्योतिषीय परामर्श आवेदन</h2>
+<div class="card">
+<form id="birthForm">
+<input name="name" placeholder="पूरा नाम" required>
+<input name="dob" type="date" required>
+<input name="time" type="time" required>
+<input name="place" id="birthPlace" placeholder="जन्म स्थान लिखें (शहर, गाँव)" autocomplete="off" required>
+<div id="birthPlaceResults" class="place-results"></div>
+<input name="mobile" type="tel" placeholder="मोबाइल नंबर (WhatsApp)" required>
+<input name="question" placeholder="आपका ज्योतिषीय प्रश्न">
+<button class="btn" type="submit">आवेदन करें</button>
+</form>
+<p>जन्म विवरण के आधार पर कुंडली अध्ययन एवं परामर्श।</p>
+</div>
+</section>
+
+<section id="match-form">
+<h2 class="heading">विवाह कुंडली मिलान आवेदन</h2>
+<div class="card">
+<form id="matchForm">
+<h3>वर का विवरण</h3>
+<input name="groomName" placeholder="वर का पूरा नाम" required>
+<input name="groomDob" type="date" required>
+<input name="groomTime" type="time" required>
+<input name="groomPlace" id="groomPlace" placeholder="वर का जन्म स्थान खोजें" autocomplete="off" required>
+<div id="groomPlaceResults" class="place-results"></div>
+
+<h3>वधू का विवरण</h3>
+<input name="brideName" placeholder="वधू का पूरा नाम" required>
+<input name="brideDob" type="date" required>
+<input name="brideTime" type="time" required>
+<input name="bridePlace" id="bridePlace" placeholder="वधू का जन्म स्थान खोजें" autocomplete="off" required>
+<div id="bridePlaceResults" class="place-results"></div>
+
+<h3>संपर्क विवरण</h3>
+<input name="mobile" type="tel" placeholder="आपका मोबाइल नंबर" required>
+<button class="btn" type="submit">मिलान आवेदन करें</button>
+</form>
+</div>
+</section>
+
+<section id="consult-form">
+<h2 class="heading">ज्योतिषीय प्रश्न एवं परामर्श</h2>
+<div class="card">
+<form id="consultForm">
+<input name="name" placeholder="आपका पूरा नाम" required>
+<input name="mobile" type="tel" placeholder="मोबाइल नंबर" required>
+<input name="dob" type="date" required>
+<input name="time" type="time">
+<input name="place" id="consultPlace" placeholder="जन्म स्थान खोजें (शहर, गाँव)" autocomplete="off">
+<div id="consultPlaceResults" class="place-results"></div>
+<textarea name="question" placeholder="अपना प्रश्न विस्तार से लिखें" required></textarea>
+<button class="btn" type="submit">परामर्श आवेदन करें</button>
+</form>
+</div>
+</section>
+
+<section id="puja">
+<h2 class="heading">पूजा एवं धार्मिक सेवाएँ</h2>
+<p class="sub">वैदिक विधि से पूजन, हवन, अनुष्ठान एवं श्रीमद्भागवत कथा।</p>
+<div class="grid">
+<div class="card">
+<div class="symbol">🪔</div>
+<h3>गृह पूजा एवं अनुष्ठान</h3>
+<p>गृह प्रवेश, सत्यनारायण पूजा एवं विशेष धार्मिक अनुष्ठान।</p>
+</div>
+<div class="card">
+<div class="symbol">🔥</div>
+<h3>हवन एवं यज्ञ</h3>
+<p>वैदिक मंत्रों के साथ विधिवत हवन एवं यज्ञ आयोजन।</p>
+</div>
+<div class="card">
+<div class="symbol">📖</div>
+<h3>श्रीमद्भागवत कथा</h3>
+<p>श्रीमद्भागवत महापुराण का भक्तिपूर्ण कथा वाचन।</p>
+</div>
+</div>
+</section>
+
+<section id="mall">
+<h2 class="heading">Puja Mall</h2>
+<p class="sub">Mantra Vaidik Seva की अपनी धार्मिक एवं पूजन सामग्री की दुकान।</p>
+<div class="grid">
+
+<div class="mall">
+<div class="symbol">🪔</div>
+<h3>पूजा सामग्री किट</h3>
+<p>दैनिक पूजन के लिए आवश्यक सामग्री।</p>
+<a href="https://wa.me/919201818189?text=Puja%20Samagri%20Kit%20ki%20jankari%20chahiye">सामान की जानकारी लें →</a>
+</div>
+
+<div class="mall">
+<div class="symbol">🔥</div>
+<h3>हवन सामग्री</h3>
+<p>हवन एवं यज्ञ के लिए पूजन सामग्री।</p>
+<a href="https://wa.me/919201818189?text=Havan%20Samagri%20ki%20jankari%20chahiye">सामान की जानकारी लें →</a>
+</div>
+
+<div class="mall">
+<div class="symbol">📿</div>
+<h3>रुद्राक्ष एवं माला</h3>
+<p>जप एवं धार्मिक उपयोग की मालाएँ।</p>
+<a href="https://wa.me/919201818189?text=Rudraksha%20aur%20Mala%20ki%20jankari%20chahiye">सामान की जानकारी लें →</a>
+</div>
+
+<div class="mall">
+<div class="symbol">🛕</div>
+<h3>विशेष पूजा पैकेज</h3>
+<p>व्रत एवं विशेष अवसरों के लिए पूजन पैकेज।</p>
+<a href="https://wa.me/919201818189?text=Vishesh%20Puja%20Package%20ki%20jankari%20chahiye">सामान की जानकारी लें →</a>
+</div>
+
+</div>
+</section>
+<section id="about">
+<div class="about">
+<h2>आचार्य मुरारी मोहन पाण्डेय</h2>
+<p>वैदिक ज्योतिष, धार्मिक अनुष्ठान एवं श्रीमद्भागवत कथा के माध्यम से सनातन परंपरा और आध्यात्मिक ज्ञान की सेवा।</p>
+<p><strong>Disha Batao</strong> — <strong>Mantra Vaidik Seva</strong> की डिजिटल पहल।</p>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2 class="heading">हमसे संपर्क करें</h2>
+<p>ज्योतिषीय परामर्श, कुंडली मिलान, पूजा एवं सामग्री संबंधी जानकारी के लिए संपर्क करें।</p>
+<a class="btn" href="https://wa.me/919201818189">WhatsApp पर बात करें</a>
+</div>
+</section>
+
+<section id="customer-chat" style="padding:30px 17px;">
+<div class="admin-card">
+<h2 style="color:#f4d58e;text-align:center;">ग्राहक Chat / मेरा आवेदन</h2>
+<p class="small-note">जिस ब्राउज़र से आवेदन भेजा है, उसी ब्राउज़र में अपना आवेदन और स्वीकृत Chat देखें।</p>
+<button id="loadMyRequestsBtn" class="btn" type="button">मेरे आवेदन देखें</button>
+<div id="myRequests"></div>
+</div>
+</section>
+
+<section id="astrologer-login" style="padding:30px 17px;text-align:center;">
+<div class="admin-card">
+<h2 style="color:#f4d58e;">ज्योतिषी Login</h2>
+<input id="astroLoginEmail" type="email" placeholder="ज्योतिषी ईमेल" class="admin-field">
+<input id="astroLoginPassword" type="password" placeholder="पासवर्ड" class="admin-field">
+<button id="astroLoginBtn" class="btn" type="button">ज्योतिषी Login</button>
+<p id="astroLoginMessage" role="status"></p>
+
+<div id="astroPanel" style="display:none;text-align:left;">
+<h3 style="color:#f4d58e;">ज्योतिषी Dashboard</h3>
+<p id="astroWelcome"></p>
+<div id="astroAssignedRequests"></div>
+<div class="admin-section">
+<h3 style="color:#f4d58e;">ग्राहक Chat</h3>
+<div id="astroChatList"></div>
+</div>
+<button id="astroLogoutBtn" class="btn" type="button">Logout</button>
+</div>
+</div>
+</section>
+
+<section id="admin-login" style="padding:30px 17px;text-align:center;">
+<div class="admin-card">
 <h2 style="color:#f4d58e;">Admin Login</h2>
 <input id="adminEmail" type="email" placeholder="Admin Email" class="admin-field">
 <input id="adminPassword" type="password" placeholder="Password" class="admin-field">
-<button id="adminLoginBtn" class="btn" type="button">Login</button><p id="adminMessage" role="status"></p>
+<button id="adminLoginBtn" class="btn" type="button">Login</button>
+<p id="adminMessage" role="status"></p>
+
 <div id="adminPanel" style="display:none;">
-<h3 style="color:#f4d58e;">Admin Dashboard</h3><p>स्वागत है। Admin Login सफल हुआ।</p>
-<div class="admin-section"><h3 style="color:#f4d58e;">आवेदन प्रबंधन</h3>
+<h3 style="color:#f4d58e;">Admin Dashboard</h3>
+<p>स्वागत है। Admin Login सफल हुआ।</p>
+
+<div class="admin-section">
+<h3 style="color:#f4d58e;">आवेदन प्रबंधन</h3>
 <button id="loadKundliBtn" class="btn" type="button">जन्म कुंडली आवेदन देखें</button>
 <button id="loadMatchBtn" class="btn" type="button">विवाह मिलान आवेदन देखें</button>
 <button id="loadConsultBtn" class="btn" type="button">ज्योतिषीय परामर्श आवेदन देखें</button>
-<div id="requestResults" style="margin:15px 0;text-align:left;"></div></div>
+<div id="requestResults" style="margin:15px 0;text-align:left;"></div>
+</div>
+
 <div id="astrologerManagement" class="admin-section" style="text-align:left;">
-<h3 style="color:#f4d58e;">ज्योतिषी प्रबंधन</h3><h4>नया ज्योतिषी जोड़ें</h4>
+<h3 style="color:#f4d58e;">ज्योतिषी प्रबंधन</h3>
+<h4>नया ज्योतिषी जोड़ें</h4>
 <input id="astroName" type="text" placeholder="ज्योतिषी का पूरा नाम" class="admin-field">
 <input id="astroEmail" type="email" placeholder="ज्योतिषी का ईमेल" class="admin-field">
 <input id="astroSpecialty" type="text" placeholder="विशेषज्ञता (जैसे विवाह, जन्म कुंडली)" class="admin-field">
 <button id="addAstrologerBtn" class="btn" type="button">ज्योतिषी का विवरण सुरक्षित करें</button>
-<p class="small-note">ज्योतिषी का Login Account Firebase Authentication में बनाएँ और उसका UID प्रोफाइल में जोड़ें। यहाँ पासवर्ड न लिखें।</p>
-<p id="astroMessage" role="status"></p><div id="astrologerList"></div>
+<p class="small-note">ज्योतिषी का Login Account Firebase Authentication में बनाएँ और उसका UID प्रोफाइल में जोड़ें।</p>
+<p id="astroMessage" role="status"></p>
+<div id="astrologerList"></div>
+
+<div class="admin-section">
+<h3 style="color:#f4d58e;">Chat के तैयार संदेश</h3>
+<select id="templateCategory" class="admin-field">
+<option value="welcome">Welcome Message</option>
+<option value="remedy">Remedies / उपाय</option>
+<option value="pujan">Pujan Suggestion</option>
+<option value="ratna">Ratna Adhikari</option>
+</select>
+<input id="templateTitle" class="admin-field" placeholder="संदेश / उपाय / पूजन / रत्न का नाम">
+<textarea id="templateText" class="admin-field" placeholder="ग्राहक को भेजा जाने वाला पूरा संदेश"></textarea>
+<input id="templatePrice" class="admin-field" placeholder="मूल्य (वैकल्पिक)">
+<input id="templateLink" class="admin-field" placeholder="लिंक (वैकल्पिक)">
+<button id="saveTemplateBtn" class="btn" type="button">तैयार संदेश सुरक्षित करें</button>
+<p id="templateMessage" class="small-note"></p>
+<div id="templateList"></div>
 </div>
+
+<div class="admin-section">
+<h3 style="color:#f4d58e;">सभी ग्राहक Chat</h3>
+<button id="loadAllChatsBtn" class="btn" type="button">सभी Chat देखें</button>
+<div id="allChatsList"></div>
+</div>
+</div>
+
 <button id="adminLogoutBtn" class="btn" type="button">Logout</button>
-</div></div></section>
+</div>
+</div>
+</section>
 
-<footer><strong>Disha Batao</strong><br>Mantra Vaidik Seva<br>वैदिक ज्योतिष एवं धार्मिक सेवाएँ<br>© 2026 Mantra Vaidik Seva. सर्वाधिकार सुरक्षित।</footer>
-
+<footer>
+<strong>Disha Batao</strong><br>
+Mantra Vaidik Seva<br>
+वैदिक ज्योतिष एवं धार्मिक सेवाएँ<br>
+© 2026 Mantra Vaidik Seva. सर्वाधिकार सुरक्षित।
+</footer>
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
-import { getAuth, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
-import { getFirestore, doc, getDoc, collection, addDoc, getDocs, updateDoc, deleteDoc, setDoc, query, where, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+import {
+  getAuth,
+  signInWithEmailAndPassword,
+  signOut,
+  signInAnonymously
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+import {
+  getFirestore,
+  doc,
+  getDoc,
+  collection,
+  addDoc,
+  getDocs,
+  updateDoc,
+  deleteDoc,
+  setDoc,
+  query,
+  where,
+  serverTimestamp,
+  writeBatch
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyDqJVSMzaMyDphxqINQqlZ39ELrPAVoCOw",
@@ -169,363 +335,1272 @@ const firebaseConfig = {
   messagingSenderId: "560325243306",
   appId: "1:560325243306:web:5adc587e6856c413c7fbd3"
 };
+
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
-const adminPanel = document.getElementById("adminPanel");
-const adminMessage = document.getElementById("adminMessage");
 
-async function verifyAdmin() {
+const $ = id => document.getElementById(id);
+
+const collections = [
+  ['kundliRequests','जन्म कुंडली आवेदन'],
+  ['matchRequests','विवाह मिलान आवेदन'],
+  ['consultRequests','ज्योतिषीय परामर्श आवेदन']
+];
+
+let adminAstros = [];
+let editingTemplateId = null;
+
+// ग्राहक की Anonymous पहचान
+async function guest() {
+  if (auth.currentUser?.isAnonymous) return auth.currentUser;
+  return (await signInAnonymously(auth)).user;
+}
+
+// Admin की पहचान
+async function isAdmin() {
   if (!auth.currentUser) return false;
-  const snap = await getDoc(doc(db, "admins", auth.currentUser.uid));
-  return snap.exists() && snap.data().role === "admin";
+
+  const s = await getDoc(doc(db,'admins',auth.currentUser.uid));
+
+  return s.exists() && s.data().role === 'admin';
 }
 
+// ज्योतिषी प्रोफाइल
+async function astroProfile(uid) {
+  let s = await getDoc(doc(db,'astrologers',uid));
 
-async function getAstrologerProfile(uid) {
-  const direct = await getDoc(doc(db, "astrologers", uid));
-  if (direct.exists() && direct.data().uid === uid) return direct.data();
-  const matches = await getDocs(query(collection(db, "astrologers"), where("uid", "==", uid)));
-  if (matches.empty) return null;
-  return matches.docs[0].data();
+  if (s.exists() && s.data().uid === uid) {
+    return s.data();
+  }
+
+  let q = await getDocs(
+    query(collection(db,'astrologers'),where('uid','==',uid))
+  );
+
+  return q.empty ? null : q.docs[0].data();
 }
 
-document.getElementById("astroLoginBtn").addEventListener("click", async () => {
-  const email = document.getElementById("astroLoginEmail").value.trim();
-  const password = document.getElementById("astroLoginPassword").value;
-  const msg = document.getElementById("astroLoginMessage");
-  msg.textContent = "लॉगिन जाँचा जा रहा है...";
-  try {
-    if (!email || !password) { msg.textContent = "ईमेल और पासवर्ड भरें।"; return; }
-    const credential = await signInWithEmailAndPassword(auth, email, password);
-    const profile = await getAstrologerProfile(credential.user.uid);
-    if (!profile || profile.uid !== credential.user.uid) {
-      await signOut(auth);
-      msg.textContent = "इस ईमेल के लिए ज्योतिषी प्रोफाइल नहीं मिली। Admin से संपर्क करें।";
-      return;
-    }
-    document.getElementById("astroPanel").style.display = "block";
-    document.getElementById("astroWelcome").textContent = "स्वागत है, " + (profile.name || "ज्योतिषी") + " जी।";
-    msg.textContent = "लॉगिन सफल हुआ।";
-    await loadAssignedRequests(credential.user.uid);
-  } catch (error) {
-    console.error(error);
-    msg.textContent = "ईमेल या पासवर्ड सही नहीं है, अथवा लॉगिन की अनुमति नहीं है।";
-  }
-});
-
-document.getElementById("astroLogoutBtn").addEventListener("click", async () => {
-  await signOut(auth);
-  document.getElementById("astroPanel").style.display = "none";
-  document.getElementById("astroLoginMessage").textContent = "Logout सफल हुआ।";
-});
-
-async function loadAssignedRequests(uid) {
-  const box = document.getElementById("astroAssignedRequests");
-  box.innerHTML = "<p>आपके आवेदन लोड हो रहे हैं...</p>";
-  const sources = [
-    ["kundliRequests", "जन्म कुंडली आवेदन"],
-    ["matchRequests", "विवाह मिलान आवेदन"],
-    ["consultRequests", "ज्योतिषीय परामर्श आवेदन"]
-  ];
-  box.innerHTML = "";
-  for (const [collectionName, title] of sources) {
-    const heading = document.createElement("h3");
-    heading.style.color = "#f4d58e";
-    heading.textContent = title;
-    box.appendChild(heading);
-    try {
-      const snap = await getDocs(query(collection(db, collectionName), where("assignedTo", "==", uid)));
-      if (snap.empty) {
-        const empty = document.createElement("p");
-        empty.textContent = "अभी कोई आवेदन आवंटित नहीं है।";
-        box.appendChild(empty);
-        continue;
-      }
-      snap.forEach(ds => {
-        const data = ds.data();
-        const card = document.createElement("div");
-        card.className = "request-card";
-        Object.entries(data).forEach(([key, value]) => {
-          if (["createdAt", "assignedTo", "assignedAstrologerName", "adminNote"].includes(key)) return;
-          const p = document.createElement("p");
-          p.style.overflowWrap = "anywhere";
-          p.textContent = key + " : " + String(value ?? "");
-          card.appendChild(p);
-        });
-        const status = document.createElement("select");
-        status.className = "admin-field";
-        status.innerHTML = '<option value="Pending">Pending</option><option value="In Progress">In Progress</option><option value="Completed">Completed</option>';
-        status.value = data.status || "Pending";
-        card.appendChild(status);
-        const note = document.createElement("textarea");
-        note.className = "admin-field";
-        note.placeholder = "कार्य संबंधी टिप्पणी";
-        note.value = data.astrologerNote || "";
-        card.appendChild(note);
-        const save = document.createElement("button");
-        save.className = "btn";
-        save.type = "button";
-        save.textContent = "स्थिति सुरक्षित करें";
-        save.addEventListener("click", async () => {
-          try {
-            await updateDoc(doc(db, collectionName, ds.id), {
-              status: status.value,
-              astrologerNote: note.value.trim()
-            });
-            alert("आवेदन की स्थिति सुरक्षित हो गई।");
-          } catch (error) {
-            console.error(error);
-            alert("अपडेट नहीं हुआ। कृपया Admin से संपर्क करें।");
-          }
-        });
-        card.appendChild(save);
-        box.appendChild(card);
-      });
-    } catch (error) {
-      console.error(error);
-      const err = document.createElement("p");
-      err.textContent = "आवेदन लोड नहीं हुए। सुरक्षा नियम जाँचें।";
-      box.appendChild(err);
-    }
-  }
+function showMessage(el,msg) {
+  if (el) el.textContent = msg;
 }
 
-document.getElementById("adminLoginBtn").addEventListener("click", async () => {
-  const email = document.getElementById("adminEmail").value.trim();
-  const password = document.getElementById("adminPassword").value;
-  if (!email || !password) { adminMessage.textContent = "कृपया Admin ईमेल और पासवर्ड भरें।"; return; }
-  try {
-    await signInWithEmailAndPassword(auth, email, password);
-    if (!(await verifyAdmin())) {
-      await signOut(auth);
-      adminMessage.textContent = "Admin अनुमति नहीं है।";
-      return;
-    }
-    adminPanel.style.display = "block";
-    adminMessage.textContent = "Login सफल हुआ।";
-    await loadAstrologers();
-  } catch (error) {
-    console.error(error);
-    adminMessage.textContent = "ईमेल या पासवर्ड सही नहीं है, अथवा लॉगिन में समस्या है।";
-  }
-});
-document.getElementById("adminLogoutBtn").addEventListener("click", async () => {
-  try { await signOut(auth); adminPanel.style.display = "none"; adminMessage.textContent = "Logout सफल हुआ।"; }
-  catch (error) { console.error(error); adminMessage.textContent = "Logout में समस्या हुई।"; }
-});
-
-// Worldwide place search (Photon / OpenStreetMap).
-function addPlaceSearch(inputId, resultsId) {
-  const input = document.getElementById(inputId);
-  const box = document.getElementById(resultsId);
+// जन्म स्थान खोज
+function addPlaceSearch(inputId,resultsId) {
+  const input = $(inputId);
+  const box = $(resultsId);
   let timer;
+
   if (!input || !box) return;
-  input.addEventListener("input", function () {
+
+  input.addEventListener('input',function() {
     clearTimeout(timer);
-    const query = this.value.trim();
-    box.innerHTML = "";
-    delete input.dataset.lat; delete input.dataset.lon;
-    if (query.length < 2) return;
-    timer = setTimeout(async () => {
+
+    const term = this.value.trim();
+    box.innerHTML = '';
+
+    if (term.length < 2) return;
+
+    timer = setTimeout(async() => {
       try {
-        const response = await fetch("https://photon.komoot.io/api/?q=" + encodeURIComponent(query) + "&limit=8");
-        if (!response.ok) throw new Error("Place search failed");
-        const data = await response.json();
-        box.innerHTML = "";
-        data.features.forEach(item => {
-          const p = item.properties || {};
-          const place = [...new Set([p.city || p.name || p.town || p.village || "", p.district || "", p.state || "", p.country || ""].filter(Boolean))].join(", ");
+        const r = await fetch(
+          'https://photon.komoot.io/api/?q='+
+          encodeURIComponent(term)+'&limit=8'
+        );
+
+        const data = await r.json();
+        box.innerHTML = '';
+
+        (data.features || []).forEach(item => {
+          const x = item.properties || {};
+
+          const place = [...new Set([
+            x.city || x.name || x.town || x.village || '',
+            x.district || '',
+            x.state || '',
+            x.country || ''
+          ].filter(Boolean))].join(', ');
+
           if (!place) return;
-          const option = document.createElement("div");
-          option.textContent = place;
-          option.addEventListener("click", () => {
+
+          const opt = document.createElement('div');
+          opt.textContent = place;
+
+          opt.onclick = () => {
             input.value = place;
-            input.dataset.lat = item.geometry.coordinates[1];
-            input.dataset.lon = item.geometry.coordinates[0];
-            input.dataset.district = p.district || "";
-            input.dataset.state = p.state || "";
-            input.dataset.country = p.country || "";
-            box.innerHTML = "";
-          });
-          box.appendChild(option);
+            box.innerHTML = '';
+          };
+
+          box.appendChild(opt);
         });
-      } catch (error) { console.error(error); box.textContent = "स्थान खोजने में समस्या हुई। दोबारा प्रयास करें।"; }
-    }, 450);
+
+      } catch(e) {
+        box.textContent = 'स्थान खोजने में समस्या हुई।';
+      }
+    },450);
   });
 }
-addPlaceSearch("birthPlace","birthPlaceResults");
-addPlaceSearch("groomPlace","groomPlaceResults");
-addPlaceSearch("bridePlace","bridePlaceResults");
-addPlaceSearch("consultPlace","consultPlaceResults");
 
-// Customer applications.
-document.getElementById("birthForm").addEventListener("submit", async e => {
-  e.preventDefault(); const f = e.target;
+addPlaceSearch('birthPlace','birthPlaceResults');
+addPlaceSearch('groomPlace','groomPlaceResults');
+addPlaceSearch('bridePlace','bridePlaceResults');
+addPlaceSearch('consultPlace','consultPlaceResults');
+
+// ग्राहक का मोबाइल अलग सुरक्षित संग्रह में
+async function submitPrivateApplication(
+  collectionName,
+  publicData,
+  mobile,
+  success,
+  form
+) {
+  const u = await guest();
+
+  const ref = doc(collection(db,collectionName));
+  const batch = writeBatch(db);
+
+  batch.set(ref,{
+    ...publicData,
+    customerUid:u.uid,
+    status:'Pending',
+    approvalStatus:'Pending',
+    chatEnabled:false,
+    createdAt:serverTimestamp()
+  });
+
+  batch.set(doc(db,'requestPrivate',ref.id),{
+    customerUid:u.uid,
+    mobile:String(mobile).trim(),
+    sourceCollection:collectionName,
+    createdAt:serverTimestamp()
+  });
+
+  await batch.commit();
+
+  alert(success);
+  form.reset();
+}
+
+// जन्म कुंडली आवेदन
+$('birthForm').addEventListener('submit',async e => {
+  e.preventDefault();
+
+  const f = e.target;
+
   try {
-    await addDoc(collection(db,"kundliRequests"), {
-      name:f.elements.name.value.trim(), dob:f.elements.dob.value, time:f.elements.time.value,
-      place:f.elements.place.value.trim(), mobile:f.elements.mobile.value.trim(),
-      question:f.elements.question.value.trim(), createdAt:serverTimestamp()
-    });
-    alert("जन्म कुंडली आवेदन सफलतापूर्वक भेज दिया गया है।"); f.reset();
-  } catch(error) { console.error(error); alert("आवेदन भेजने में समस्या हुई। कृपया दोबारा प्रयास करें।"); }
-});
-document.getElementById("matchForm").addEventListener("submit", async e => {
-  e.preventDefault(); const f = e.target;
-  try {
-    await addDoc(collection(db,"matchRequests"), {
-      groomName:f.elements.groomName.value.trim(), groomDob:f.elements.groomDob.value,
-      groomTime:f.elements.groomTime.value, groomPlace:f.elements.groomPlace.value.trim(),
-      brideName:f.elements.brideName.value.trim(), brideDob:f.elements.brideDob.value,
-      brideTime:f.elements.brideTime.value, bridePlace:f.elements.bridePlace.value.trim(),
-      mobile:f.elements.mobile.value.trim(), createdAt:serverTimestamp()
-    });
-    alert("विवाह कुंडली मिलान आवेदन सफलतापूर्वक भेज दिया गया है।"); f.reset();
-  } catch(error) { console.error(error); alert("आवेदन भेजने में समस्या हुई। कृपया दोबारा प्रयास करें।"); }
-});
-document.getElementById("consultForm").addEventListener("submit", async e => {
-  e.preventDefault(); const f = e.target;
-  try {
-    await addDoc(collection(db,"consultRequests"), {
-      name:f.elements.name.value.trim(), mobile:f.elements.mobile.value.trim(),
-      dob:f.elements.dob.value, time:f.elements.time.value, place:f.elements.place.value.trim(),
-      question:f.elements.question.value.trim(), createdAt:serverTimestamp()
-    });
-    alert("ज्योतिषीय परामर्श आवेदन सफलतापूर्वक भेज दिया गया है।"); f.reset();
-  } catch(error) { console.error(error); alert("आवेदन भेजने में समस्या हुई। कृपया दोबारा प्रयास करें।"); }
+    await submitPrivateApplication(
+      'kundliRequests',
+      {
+        name:f.elements.name.value.trim(),
+        dob:f.elements.dob.value,
+        time:f.elements.time.value,
+        place:f.elements.place.value.trim(),
+        question:f.elements.question.value.trim()
+      },
+      f.elements.mobile.value,
+      'जन्म कुंडली आवेदन सफलतापूर्वक भेज दिया गया है।',
+      f
+    );
+
+  } catch(err) {
+    console.error(err);
+    alert('आवेदन नहीं भेजा जा सका। कृपया पुनः प्रयास करें।');
+  }
 });
 
-// Admin request viewer, status, notes and WhatsApp contact.
-async function showApplications(collectionName, title) {
-  const box = document.getElementById("requestResults");
-  box.textContent = title + " लोड हो रहे हैं...";
+// विवाह मिलान आवेदन
+$('matchForm').addEventListener('submit',async e => {
+  e.preventDefault();
+
+  const f = e.target;
+
   try {
-    if (!(await verifyAdmin())) { box.textContent = "कृपया Admin Login करें।"; return; }
-    const snapshot = await getDocs(collection(db,collectionName));
-    box.innerHTML = "";
-    if (snapshot.empty) { box.textContent = "अभी कोई आवेदन प्राप्त नहीं हुआ है।"; return; }
-    for (const ds of snapshot.docs) {
-      const data = ds.data();
-      const card = document.createElement("div"); card.className = "request-card";
-      const h = document.createElement("h3"); h.style.color = "#f4d58e"; h.textContent = title; card.appendChild(h);
-      Object.entries(data).forEach(([key,value]) => {
-        if (key === "createdAt") return;
-        const p = document.createElement("p"); p.style.cssText = "margin:7px 0;overflow-wrap:anywhere;";
-        p.textContent = key + " : " + String(value ?? ""); card.appendChild(p);
+    await submitPrivateApplication(
+      'matchRequests',
+      {
+        groomName:f.elements.groomName.value.trim(),
+        groomDob:f.elements.groomDob.value,
+        groomTime:f.elements.groomTime.value,
+        groomPlace:f.elements.groomPlace.value.trim(),
+        brideName:f.elements.brideName.value.trim(),
+        brideDob:f.elements.brideDob.value,
+        brideTime:f.elements.brideTime.value,
+        bridePlace:f.elements.bridePlace.value.trim()
+      },
+      f.elements.mobile.value,
+      'विवाह मिलान आवेदन सफलतापूर्वक भेज दिया गया है।',
+      f
+    );
+
+  } catch(err) {
+    console.error(err);
+    alert('आवेदन नहीं भेजा जा सका। कृपया पुनः प्रयास करें।');
+  }
+});
+
+// ज्योतिषीय परामर्श आवेदन
+$('consultForm').addEventListener('submit',async e => {
+  e.preventDefault();
+
+  const f = e.target;
+
+  try {
+    await submitPrivateApplication(
+      'consultRequests',
+      {
+        name:f.elements.name.value.trim(),
+        dob:f.elements.dob.value,
+        time:f.elements.time.value,
+        place:f.elements.place.value.trim(),
+        question:f.elements.question.value.trim()
+      },
+      f.elements.mobile.value,
+      'ज्योतिषीय परामर्श आवेदन सफलतापूर्वक भेज दिया गया है।',
+      f
+    );
+
+  } catch(err) {
+    console.error(err);
+    alert('आवेदन नहीं भेजा जा सका। कृपया पुनः प्रयास करें।');
+  }
+});
+
+// ज्योतिषियों की सूची
+async function loadAstrologers() {
+  const host = $('astrologerList');
+  host.innerHTML = '';
+
+  const snap = await getDocs(collection(db,'astrologers'));
+
+  adminAstros = snap.docs
+    .map(d=>d.data())
+    .filter(x=>x.uid);
+
+  if (!adminAstros.length) {
+    host.textContent = 'अभी कोई ज्योतिषी दर्ज नहीं है।';
+    return;
+  }
+
+  adminAstros.forEach(a => {
+    const c = document.createElement('div');
+    c.className = 'request-card';
+    c.textContent =
+      `${a.name||'ज्योतिषी'} | ${a.email||''} | ${a.specialty||''}`;
+
+    host.appendChild(c);
+  });
+}
+
+// आवेदन को ज्योतिषी को सौंपना
+async function makeAssignment(collectionName,id,data,uid,name) {
+  const aRef = doc(
+    db,'astrologerAssignments',collectionName+'_'+id
+  );
+
+  const chatId = collectionName+'_'+id;
+
+  const safe = {
+    requestId:id,
+    sourceCollection:collectionName,
+    customerUid:data.customerUid||'',
+    assignedTo:uid,
+    assignedAstrologerName:name,
+    requestType:collectionName,
+    name:data.name||'',
+    dob:data.dob||'',
+    time:data.time||'',
+    place:data.place||'',
+    question:data.question||'',
+    groomName:data.groomName||'',
+    groomDob:data.groomDob||'',
+    groomTime:data.groomTime||'',
+    groomPlace:data.groomPlace||'',
+    brideName:data.brideName||'',
+    brideDob:data.brideDob||'',
+    brideTime:data.brideTime||'',
+    bridePlace:data.bridePlace||'',
+    status:data.status||'Pending',
+    astrologerNote:'',
+    createdAt:data.createdAt||serverTimestamp(),
+    chatApproved:false,
+    chatId
+  };
+
+  await setDoc(aRef,safe,{merge:true});
+
+  await updateDoc(doc(db,collectionName,id),{
+    assignedTo:uid,
+    assignedAstrologerName:name,
+    status:data.status||'Pending'
+  });
+
+  return chatId;
+}
+
+// Admin के आवेदन देखने का कार्य
+async function showApplications(collectionName,title) {
+  const box = $('requestResults');
+  box.textContent = 'आवेदन लोड हो रहे हैं...';
+
+  try {
+    if (!(await isAdmin())) {
+      throw Error('Admin login आवश्यक है');
+    }
+
+    const snap = await getDocs(collection(db,collectionName));
+    box.innerHTML = '';
+
+    if (snap.empty) {
+      box.textContent = 'अभी कोई आवेदन प्राप्त नहीं हुआ है।';
+      return;
+    }
+
+    for (const ds of snap.docs) {
+      const d = ds.data();
+      const card = document.createElement('div');
+
+      card.className = 'request-card';
+
+      const h = document.createElement('h3');
+      h.style.color = '#f4d58e';
+      h.textContent = title;
+      card.appendChild(h);
+
+      Object.entries(d).forEach(([k,v]) => {
+        if (['createdAt','customerUid'].includes(k)) return;
+
+        const p = document.createElement('p');
+        p.textContent = k+' : '+String(v??'');
+        card.appendChild(p);
       });
-      const status = document.createElement("select");
-      status.innerHTML = '<option value="Pending">Pending</option><option value="In Progress">In Progress</option><option value="Completed">Completed</option>';
-      status.value = data.status || "Pending"; status.style.cssText = "padding:10px;margin:10px 0;width:100%;";
-      status.addEventListener("change", async () => {
-        try { await updateDoc(doc(db,collectionName,ds.id),{status:status.value}); alert("आवेदन की स्थिति अपडेट हो गई।"); }
-        catch(error) { console.error(error); alert("स्थिति अपडेट नहीं हुई।"); }
-      });
-      card.appendChild(status);
-      const note = document.createElement("textarea"); note.placeholder = "इस आवेदन पर अपनी टिप्पणी लिखें";
-      note.value = data.adminNote || ""; note.style.cssText = "width:100%;padding:12px;margin-top:12px;";
-      const save = document.createElement("button"); save.className = "btn"; save.type = "button"; save.textContent = "टिप्पणी सुरक्षित करें";
-      save.addEventListener("click", async () => {
-        try { await updateDoc(doc(db,collectionName,ds.id),{adminNote:note.value.trim()}); alert("टिप्पणी सुरक्षित हो गई।"); }
-        catch(error) { console.error(error); alert("टिप्पणी सुरक्षित नहीं हुई।"); }
-      });
-      card.appendChild(note); card.appendChild(save);
-      if (data.mobile) {
-        const phone = String(data.mobile).replace(/\D/g,"");
-        const fullPhone = phone.length === 10 ? "91" + phone : phone;
-        const wa = document.createElement("a");
-        wa.href = "https://wa.me/" + fullPhone + "?text=" + encodeURIComponent("नमस्ते, आपका " + title + " का आवेदन हमें प्राप्त हुआ है। आपके आवेदन के संबंध में बात करने के लिए संपर्क कर रहे हैं। - Mantra Vaidik Seva");
-        wa.target = "_blank"; wa.rel = "noopener noreferrer"; wa.className = "btn"; wa.textContent = "WhatsApp पर संपर्क करें";
-        card.appendChild(wa);
+
+      let phone = '';
+
+      try {
+        const priv = await getDoc(
+          doc(db,'requestPrivate',ds.id)
+        );
+
+        if (priv.exists()) phone = priv.data().mobile||'';
+
+      } catch(e) {
+        console.warn('Private contact unavailable',e);
       }
-      const assignRow = document.createElement("div");
-      assignRow.style.cssText = "margin-top:12px;";
-      const assignSelect = document.createElement("select");
-      assignSelect.className = "admin-field";
-      assignSelect.innerHTML = '<option value="">ज्योतिषी चुनें</option>';
-      const astroSnap = await getDocs(collection(db, "astrologers"));
-      astroSnap.forEach(a => {
-        const astro = a.data();
-        if (!astro.uid || astro.sourceRecordId) return;
-        const opt = document.createElement("option");
-        opt.value = astro.uid;
-        opt.textContent = astro.name || astro.email || "ज्योतिषी";
-        assignSelect.appendChild(opt);
+
+      if (!phone && d.mobile) phone = d.mobile;
+
+      if (phone) {
+        const p = document.createElement('p');
+        p.textContent = 'मोबाइल: '+phone;
+        card.appendChild(p);
+
+        const a = document.createElement('a');
+        a.className = 'btn';
+        a.target = '_blank';
+        a.rel = 'noopener';
+
+        a.href =
+          'https://wa.me/'+phone.replace(/\D/g,'')+
+          '?text='+encodeURIComponent(
+            'नमस्ते, आपका आवेदन हमें प्राप्त हुआ है। - Mantra Vaidik Seva'
+          );
+
+        a.textContent = 'WhatsApp संपर्क';
+        card.appendChild(a);
+      }
+
+      const sel = document.createElement('select');
+      sel.className = 'admin-field';
+      sel.innerHTML = '<option value="">ज्योतिषी चुनें</option>';
+
+      adminAstros.forEach(a => {
+        const o = document.createElement('option');
+        o.value = a.uid;
+        o.textContent = a.name||a.email;
+        sel.appendChild(o);
       });
-      assignSelect.value = data.assignedTo || "";
-      const assignBtn = document.createElement("button");
-      assignBtn.type = "button"; assignBtn.className = "btn"; assignBtn.textContent = "ज्योतिषी को आवेदन सौंपें";
-      assignBtn.addEventListener("click", async () => {
+
+      sel.value = d.assignedTo||'';
+      card.appendChild(sel);
+
+      const assign = document.createElement('button');
+      assign.className = 'btn';
+      assign.textContent = 'ज्योतिषी को सौंपें';
+
+      assign.onclick = async() => {
         try {
-          if (!assignSelect.value) { alert("पहले ज्योतिषी चुनें।"); return; }
-          const chosen = astroSnap.docs.find(a => a.data().uid === assignSelect.value);
-          const chosenName = chosen?.data().name || "";
-          await updateDoc(doc(db,collectionName,ds.id), {
-            assignedTo: assignSelect.value,
-            assignedAstrologerName: chosenName,
-            status: data.status || "Pending"
+          const a = adminAstros.find(x=>x.uid===sel.value);
+
+          if (!a) throw Error('ज्योतिषी चुनें');
+
+          await makeAssignment(
+            collectionName,ds.id,d,a.uid,a.name||'ज्योतिषी'
+          );
+
+          alert('आवेदन सौंप दिया गया।');
+
+        } catch(e) {
+          console.error(e);
+          alert('आवेदन सौंपा नहीं जा सका।');
+        }
+      };
+
+      card.appendChild(assign);
+
+      const status = document.createElement('select');
+      status.className = 'admin-field';
+      status.innerHTML =
+        '<option>Pending</option><option>In Progress</option><option>Completed</option>';
+
+      status.value = d.status||'Pending';
+
+      status.onchange = () => updateDoc(
+        doc(db,collectionName,ds.id),
+        {status:status.value}
+      ).catch(e=>alert('स्थिति अपडेट नहीं हुई।'));
+
+      card.appendChild(status);
+
+      const note = document.createElement('textarea');
+      note.className = 'admin-field';
+      note.placeholder = 'Admin टिप्पणी';
+      note.value = d.adminNote||'';
+      card.appendChild(note);
+
+      const save = document.createElement('button');
+      save.className = 'btn';
+      save.textContent = 'टिप्पणी सुरक्षित करें';
+
+      save.onclick = () => updateDoc(
+        doc(db,collectionName,ds.id),
+        {adminNote:note.value.trim()}
+      )
+      .then(()=>alert('टिप्पणी सुरक्षित।'))
+      .catch(()=>alert('टिप्पणी सुरक्षित नहीं हुई।'));
+
+      card.appendChild(save);
+
+      const approve = document.createElement('button');
+      approve.className = 'btn';
+      approve.textContent =
+        d.chatEnabled?'Chat स्वीकृत':'Chat स्वीकृत करें';
+
+      approve.onclick = async() => {
+        try {
+          if (!d.assignedTo) {
+            throw Error('पहले ज्योतिषी को आवेदन सौंपें');
+          }
+
+          const chatId = collectionName+'_'+ds.id;
+          const batch = writeBatch(db);
+
+          batch.set(doc(db,'chats',chatId),{
+            requestId:ds.id,
+            sourceCollection:collectionName,
+            customerUid:d.customerUid||'',
+            assignedTo:d.assignedTo,
+            approved:true,
+            createdAt:serverTimestamp()
+          },{merge:true});
+
+          batch.set(
+            doc(db,'astrologerAssignments',chatId),
+            {
+              requestId:ds.id,
+              sourceCollection:collectionName,
+              customerUid:d.customerUid||'',
+              assignedTo:d.assignedTo,
+              assignedAstrologerName:d.assignedAstrologerName||'',
+              requestType:collectionName,
+              name:d.name||'',
+              groomName:d.groomName||'',
+              brideName:d.brideName||'',
+              status:d.status||'Pending',
+              chatApproved:true,
+              chatId
+            },
+            {merge:true}
+          );
+
+          batch.update(doc(db,collectionName,ds.id),{
+            approvalStatus:'Approved',
+            chatEnabled:true,
+            chatId
           });
-          alert("आवेदन ज्योतिषी को सौंप दिया गया।");
-        } catch(error) { console.error(error); alert("आवेदन सौंपा नहीं जा सका।"); }
-      });
-      assignRow.appendChild(assignSelect); assignRow.appendChild(assignBtn); card.appendChild(assignRow);
+
+          await batch.commit();
+
+          approve.textContent = 'Chat स्वीकृत';
+          alert('Chat स्वीकृत कर दी गई।');
+
+        } catch(e) {
+          console.error(e);
+          alert(e.message||'Chat स्वीकृत नहीं हुई।');
+        }
+      };
+
+      card.appendChild(approve);
       box.appendChild(card);
     }
-  } catch(error) { console.error(error); box.textContent = "आवेदन लोड नहीं हुए। Firestore Rules या Login की अनुमति जाँचनी होगी।"; }
-}
-document.getElementById("loadKundliBtn").addEventListener("click",()=>showApplications("kundliRequests","जन्म कुंडली आवेदन"));
-document.getElementById("loadMatchBtn").addEventListener("click",()=>showApplications("matchRequests","विवाह मिलान आवेदन"));
-document.getElementById("loadConsultBtn").addEventListener("click",()=>showApplications("consultRequests","ज्योतिषीय परामर्श आवेदन"));
 
-// Astrologer profile records. This does NOT create an Authentication login.
-const astroMessage = document.getElementById("astroMessage");
-async function loadAstrologers() {
-  const list = document.getElementById("astrologerList"); list.innerHTML = "";
-  try {
-    if (!(await verifyAdmin())) return;
-    const snapshot = await getDocs(collection(db,"astrologers"));
-    if (snapshot.empty) { list.textContent = "अभी कोई ज्योतिषी दर्ज नहीं है।"; return; }
-    for (const ds of snapshot.docs) {
-      const data = ds.data();
-      if (data.sourceRecordId) continue;
-      if (data.uid) {
-        await setDoc(doc(db, "astrologers", data.uid), {
-          ...data, uid: data.uid, accountStatus: "active", sourceRecordId: ds.id
-        }, { merge: true });
-        await updateDoc(doc(db, "astrologers", ds.id), { accountStatus: "active" });
-      }
-      const card = document.createElement("div"); card.className = "request-card";
-      const h = document.createElement("h4"); h.style.color = "#f4d58e"; h.textContent = data.name || "ज्योतिषी"; card.appendChild(h);
-      const p = document.createElement("p");
-      p.textContent = "ईमेल: " + (data.email || "") + " | विशेषज्ञता: " + (data.specialty || "") + " | अकाउंट स्थिति: " + (data.accountStatus || "अभी नहीं बना");
-      card.appendChild(p);
-      const del = document.createElement("button"); del.type = "button"; del.className = "btn"; del.textContent = "रिकॉर्ड हटाएँ";
-      del.addEventListener("click", async () => {
-        if (!confirm("क्या इस ज्योतिषी का रिकॉर्ड हटाना चाहते हैं?")) return;
-        try { await deleteDoc(doc(db,"astrologers",ds.id)); await loadAstrologers(); astroMessage.textContent = "रिकॉर्ड हटा दिया गया।"; }
-        catch(error) { console.error(error); astroMessage.textContent = "रिकॉर्ड हटाया नहीं जा सका।"; }
-      });
-      card.appendChild(del); list.appendChild(card);
-    }
-  } catch(error) { console.error(error); list.textContent = "ज्योतिषियों की सूची लोड नहीं हुई। Firestore Rules जाँचें।"; }
+  } catch(e) {
+    console.error(e);
+    box.textContent =
+      'आवेदन लोड नहीं हुए। Firestore Rules जाँचें।';
+  }
 }
-document.getElementById("addAstrologerBtn").addEventListener("click", async () => {
+
+$('loadKundliBtn').onclick =
+  () => showApplications('kundliRequests','जन्म कुंडली आवेदन');
+
+$('loadMatchBtn').onclick =
+  () => showApplications('matchRequests','विवाह मिलान आवेदन');
+
+$('loadConsultBtn').onclick =
+  () => showApplications('consultRequests','ज्योतिषीय परामर्श आवेदन');
+  // ===============================
+// ADMIN LOGIN
+// ===============================
+
+$('adminLoginBtn').onclick = async() => {
+  const email = $('adminEmail').value.trim();
+  const password = $('adminPassword').value;
+
   try {
-    if (!(await verifyAdmin())) { astroMessage.textContent = "पहले Admin Login करें।"; return; }
-    const name = document.getElementById("astroName").value.trim();
-    const email = document.getElementById("astroEmail").value.trim().toLowerCase();
-    const specialty = document.getElementById("astroSpecialty").value.trim();
-    if (!name || !email || !specialty) { astroMessage.textContent = "कृपया नाम, ईमेल और विशेषज्ञता भरें।"; return; }
-    await addDoc(collection(db,"astrologers"), {
-      name, email, specialty, accountStatus:"अभी नहीं बना", createdAt:serverTimestamp()
-    });
-    document.getElementById("astroName").value = "";
-    document.getElementById("astroEmail").value = "";
-    document.getElementById("astroSpecialty").value = "";
-    astroMessage.textContent = "ज्योतिषी का विवरण सुरक्षित हो गया।";
+    await signInWithEmailAndPassword(auth,email,password);
+
+    if (!(await isAdmin())) {
+      await signOut(auth);
+      throw Error('यह Admin अकाउंट नहीं है।');
+    }
+
+    $('adminPanel').style.display = 'block';
+    showMessage($('adminMessage'),'Admin Login सफल।');
+
     await loadAstrologers();
-  } catch(error) { console.error(error); astroMessage.textContent = "विवरण सुरक्षित नहीं हुआ। Firestore Rules जाँचें।"; }
-});
+    await loadTemplates();
+
+  } catch(e) {
+    console.error(e);
+    showMessage($('adminMessage'),'Login असफल। ईमेल और पासवर्ड जाँचें।');
+  }
+};
+
+$('adminLogoutBtn').onclick = async() => {
+  await signOut(auth);
+  $('adminPanel').style.display = 'none';
+  showMessage($('adminMessage'),'Logout हो गया।');
+};
+
+// ===============================
+// ASTROLOGER LOGIN
+// ===============================
+
+$('astroLoginBtn').onclick = async() => {
+  try {
+    const email = $('astroLoginEmail').value.trim();
+    const password = $('astroLoginPassword').value;
+
+    await signInWithEmailAndPassword(auth,email,password);
+
+    const profile = await astroProfile(auth.currentUser.uid);
+
+    if (!profile || profile.accountStatus === 'disabled') {
+      await signOut(auth);
+      throw Error('ज्योतिषी प्रोफाइल सक्रिय नहीं है।');
+    }
+
+    $('astroPanel').style.display = 'block';
+    $('astroWelcome').textContent =
+      'स्वागत है, '+(profile.name||'ज्योतिषी');
+
+    showMessage($('astroLoginMessage'),'Login सफल।');
+
+    await loadAssignedRequests();
+    await loadAstrologerChats();
+
+  } catch(e) {
+    console.error(e);
+    showMessage($('astroLoginMessage'),e.message||'Login असफल।');
+  }
+};
+
+$('astroLogoutBtn').onclick = async() => {
+  await signOut(auth);
+  $('astroPanel').style.display = 'none';
+  showMessage($('astroLoginMessage'),'Logout हो गया।');
+};
+
+// ===============================
+// ASTROLOGER MANAGEMENT
+// ===============================
+
+$('addAstrologerBtn').onclick = async() => {
+  try {
+    if (!(await isAdmin())) throw Error('Admin Login आवश्यक है');
+
+    const name = $('astroName').value.trim();
+    const email = $('astroEmail').value.trim();
+    const specialty = $('astroSpecialty').value.trim();
+
+    if (!name || !email) {
+      throw Error('नाम और ईमेल आवश्यक हैं।');
+    }
+
+    const snap = await getDocs(query(
+      collection(db,'astrologers'),
+      where('email','==',email)
+    ));
+
+    if (snap.empty) {
+      throw Error('पहले Firebase Authentication में इस ज्योतिषी का Login Account बनाएँ। फिर उसका UID प्रोफाइल में जोड़ें।');
+    }
+
+    const record = snap.docs[0].data();
+
+    if (!record.uid) {
+      throw Error('ज्योतिषी का UID उपलब्ध नहीं है।');
+    }
+
+    const profile = {
+      uid:record.uid,
+      name,
+      email,
+      specialty,
+      accountStatus:'active'
+    };
+
+    await setDoc(
+      doc(db,'astrologers',record.uid),
+      profile,
+      {merge:true}
+    );
+
+    $('astroName').value = '';
+    $('astroEmail').value = '';
+    $('astroSpecialty').value = '';
+
+    showMessage(
+      $('astroMessage'),
+      'ज्योतिषी का विवरण सुरक्षित हो गया।'
+    );
+
+    await loadAstrologers();
+
+  } catch(e) {
+    console.error(e);
+    showMessage(
+      $('astroMessage'),
+      e.message||'विवरण सुरक्षित नहीं हुआ।'
+    );
+  }
+};
+
+// ===============================
+// ASTROLOGER ASSIGNED APPLICATIONS
+// ===============================
+
+async function loadAssignedRequests() {
+  const host = $('astroAssignedRequests');
+  host.innerHTML = 'आवेदन लोड हो रहे हैं...';
+
+  try {
+    const uid = auth.currentUser.uid;
+
+    const snap = await getDocs(query(
+      collection(db,'astrologerAssignments'),
+      where('assignedTo','==',uid)
+    ));
+
+    host.innerHTML = '';
+
+    if (snap.empty) {
+      host.textContent = 'अभी कोई आवेदन आवंटित नहीं हुआ है।';
+      return;
+    }
+
+    snap.forEach(ds => {
+      const d = ds.data();
+      const card = document.createElement('div');
+      card.className = 'request-card';
+
+      const title = document.createElement('h3');
+      title.style.color = '#f4d58e';
+      title.textContent = 'आवंटित आवेदन';
+      card.appendChild(title);
+
+      const fields = [
+        ['नाम',d.name],
+        ['वर',d.groomName],
+        ['वधू',d.brideName],
+        ['जन्म तिथि',d.dob],
+        ['जन्म स्थान',d.place],
+        ['प्रश्न',d.question],
+        ['स्थिति',d.status]
+      ];
+
+      fields.forEach(([label,value]) => {
+        if (!value) return;
+        const p = document.createElement('p');
+        p.textContent = label+': '+value;
+        card.appendChild(p);
+      });
+
+      const status = document.createElement('select');
+      status.className = 'admin-field';
+      status.innerHTML =
+        '<option>Pending</option><option>In Progress</option><option>Completed</option>';
+
+      status.value = d.status||'Pending';
+      card.appendChild(status);
+
+      const note = document.createElement('textarea');
+      note.className = 'admin-field';
+      note.placeholder = 'ग्राहक के लिए ज्योतिषीय टिप्पणी';
+      note.value = d.astrologerNote||'';
+      card.appendChild(note);
+
+      const save = document.createElement('button');
+      save.className = 'btn';
+      save.textContent = 'स्थिति और टिप्पणी सुरक्षित करें';
+
+      save.onclick = async() => {
+        try {
+          await updateDoc(
+            doc(db,'astrologerAssignments',ds.id),
+            {
+              status:status.value,
+              astrologerNote:note.value.trim()
+            }
+          );
+
+          alert('जानकारी सुरक्षित हो गई।');
+
+        } catch(e) {
+          console.error(e);
+          alert('जानकारी सुरक्षित नहीं हुई।');
+        }
+      };
+
+      card.appendChild(save);
+      host.appendChild(card);
+    });
+
+  } catch(e) {
+    console.error(e);
+    host.textContent = 'आवेदन लोड नहीं हुए।';
+  }
+}
+
+// ===============================
+// CUSTOMER - MY APPLICATIONS
+// ===============================
+
+$('loadMyRequestsBtn').onclick = loadMyRequests;
+
+async function loadMyRequests() {
+  const host = $('myRequests');
+  host.textContent = 'आपके आवेदन खोजे जा रहे हैं...';
+
+  try {
+    const u = await guest();
+    host.innerHTML = '';
+
+    for (const [collectionName,title] of collections) {
+      const snap = await getDocs(query(
+        collection(db,collectionName),
+        where('customerUid','==',u.uid)
+      ));
+
+      snap.forEach(ds => {
+        const d = ds.data();
+        const card = document.createElement('div');
+        card.className = 'request-card';
+
+        const h = document.createElement('h3');
+        h.style.color = '#f4d58e';
+        h.textContent = title;
+        card.appendChild(h);
+
+        const p = document.createElement('p');
+        p.textContent = 'स्थिति: '+(d.status||'Pending');
+        card.appendChild(p);
+
+        const approval = document.createElement('p');
+        approval.textContent = d.chatEnabled
+          ? 'आपकी Chat स्वीकृत है।'
+          : 'आपका आवेदन Admin की स्वीकृति की प्रतीक्षा में है।';
+
+        card.appendChild(approval);
+
+        if (d.chatEnabled && d.chatId) {
+          const btn = document.createElement('button');
+          btn.className = 'btn';
+          btn.textContent = 'Chat खोलें';
+          btn.onclick = () => renderChat(d.chatId,'customer');
+          card.appendChild(btn);
+        }
+
+        host.appendChild(card);
+      });
+    }
+
+    if (!host.children.length) {
+      host.textContent =
+        'इस ब्राउज़र से अभी कोई आवेदन नहीं मिला।';
+    }
+
+  } catch(e) {
+    console.error(e);
+    host.textContent = 'आवेदन लोड नहीं हो सके।';
+  }
+}
+
+// ===============================
+// ASTROLOGER CHAT LIST
+// ===============================
+
+async function loadAstrologerChats() {
+  const host = $('astroChatList');
+  host.innerHTML = '';
+
+  try {
+    const snap = await getDocs(query(
+      collection(db,'astrologerAssignments'),
+      where('assignedTo','==',auth.currentUser.uid)
+    ));
+
+    snap.forEach(ds => {
+      const d = ds.data();
+
+      if (!d.chatApproved || !d.chatId) return;
+
+      const btn = document.createElement('button');
+      btn.className = 'btn';
+      btn.textContent = 'ग्राहक Chat खोलें';
+      btn.onclick = () => renderChat(d.chatId,'astrologer');
+
+      host.appendChild(btn);
+    });
+
+    if (!host.children.length) {
+      host.textContent = 'अभी कोई स्वीकृत Chat नहीं है।';
+    }
+
+  } catch(e) {
+    console.error(e);
+    host.textContent = 'Chat सूची लोड नहीं हुई।';
+  }
+}
+
+// ===============================
+// CHAT SYSTEM
+// ===============================
+
+async function renderChat(chatId,role) {
+  const old = document.getElementById('chatWindow');
+  if (old) old.remove();
+
+  const panel = document.createElement('div');
+  panel.id = 'chatWindow';
+  panel.className = 'admin-card';
+  panel.style.marginTop = '20px';
+
+  const heading = document.createElement('h3');
+  heading.style.color = '#f4d58e';
+  heading.textContent = 'सुरक्षित ग्राहक Chat';
+  panel.appendChild(heading);
+
+  const messages = document.createElement('div');
+  messages.id = 'chatMessages';
+  messages.style.cssText =
+    'max-height:350px;overflow-y:auto;padding:10px;background:#08182f;border-radius:10px;';
+
+  panel.appendChild(messages);
+
+  const templateBox = document.createElement('div');
+  templateBox.id = 'chatTemplateOptions';
+  panel.appendChild(templateBox);
+
+  const input = document.createElement('textarea');
+  input.id = 'chatText';
+  input.className = 'admin-field';
+  input.placeholder = 'अपना संदेश लिखें...';
+  panel.appendChild(input);
+
+  const send = document.createElement('button');
+  send.className = 'btn';
+  send.textContent = 'संदेश भेजें';
+
+  send.onclick = async() => {
+    const text = input.value.trim();
+    if (!text) return;
+
+    try {
+      const chat = await getDoc(doc(db,'chats',chatId));
+
+      if (!chat.exists() || chat.data().approved !== true) {
+        alert('यह Chat अभी स्वीकृत नहीं है।');
+        return;
+      }
+
+      await addDoc(
+        collection(db,'chats',chatId,'messages'),
+        {
+          text,
+          senderUid:auth.currentUser.uid,
+          senderRole:role,
+          createdAt:serverTimestamp()
+        }
+      );
+
+      input.value = '';
+      await loadChatMessages(chatId);
+
+    } catch(e) {
+      console.error(e);
+      alert('संदेश नहीं भेजा जा सका।');
+    }
+  };
+
+  panel.appendChild(send);
+
+  const refresh = document.createElement('button');
+  refresh.className = 'btn btn2';
+  refresh.textContent = 'संदेश Refresh करें';
+  refresh.onclick = () => loadChatMessages(chatId);
+  panel.appendChild(refresh);
+
+  const close = document.createElement('button');
+  close.className = 'btn btn2';
+  close.textContent = 'Chat बंद करें';
+  close.onclick = () => panel.remove();
+  panel.appendChild(close);
+
+  const target = role === 'customer'
+    ? $('myRequests')
+    : role === 'astrologer'
+      ? $('astroChatList')
+      : $('allChatsList');
+
+  target.appendChild(panel);
+
+  await loadChatMessages(chatId);
+
+  if (role === 'astrologer' || role === 'admin') {
+    await showChatTemplates(panel,chatId,role);
+  }
+}
+
+async function loadChatMessages(chatId) {
+  const host = $('chatMessages');
+  if (!host) return;
+
+  try {
+    const snap = await getDocs(
+      collection(db,'chats',chatId,'messages')
+    );
+
+    host.innerHTML = '';
+
+    const sorted = snap.docs.sort((a,b) => {
+      const x = a.data().createdAt?.toMillis?.() || 0;
+      const y = b.data().createdAt?.toMillis?.() || 0;
+      return x-y;
+    });
+
+    sorted.forEach(ds => {
+      const d = ds.data();
+
+      const bubble = document.createElement('div');
+      bubble.style.cssText =
+        'padding:10px;margin:8px 0;border-radius:9px;background:#173657;';
+
+      const sender = document.createElement('strong');
+      sender.style.color = '#f4d58e';
+
+      sender.textContent =
+        d.senderRole === 'customer' ? 'ग्राहक' :
+        d.senderRole === 'astrologer' ? 'ज्योतिषी' : 'Admin';
+
+      const text = document.createElement('p');
+      text.style.whiteSpace = 'pre-wrap';
+      text.textContent = d.text || '';
+
+      bubble.append(sender,text);
+      host.appendChild(bubble);
+    });
+
+    host.scrollTop = host.scrollHeight;
+
+  } catch(e) {
+    console.error(e);
+    host.textContent = 'Chat संदेश लोड नहीं हो सके।';
+  }
+}
+
+// ===============================
+// READY MESSAGE MANAGEMENT
+// ===============================
+
+async function loadTemplates() {
+  const host = $('templateList');
+  if (!host) return;
+
+  host.innerHTML = 'संदेश लोड हो रहे हैं...';
+
+  try {
+    const snap = await getDocs(collection(db,'quickMessages'));
+    host.innerHTML = '';
+
+    if (snap.empty) {
+      host.textContent = 'अभी कोई तैयार संदेश नहीं है।';
+      return;
+    }
+
+    snap.forEach(ds => {
+      const d = ds.data();
+      const card = document.createElement('div');
+      card.className = 'request-card';
+
+      const title = document.createElement('h4');
+      title.style.color = '#f4d58e';
+      title.textContent = d.title || 'तैयार संदेश';
+
+      const body = document.createElement('p');
+      body.textContent = d.text || '';
+
+      const category = document.createElement('p');
+      category.textContent = 'श्रेणी: '+(d.category||'');
+
+      const edit = document.createElement('button');
+      edit.className = 'btn';
+      edit.textContent = 'संपादित करें';
+
+      edit.onclick = () => {
+        $('templateCategory').value = d.category || 'welcome';
+        $('templateTitle').value = d.title || '';
+        $('templateText').value = d.text || '';
+        $('templatePrice').value = d.price || '';
+        $('templateLink').value = d.link || '';
+
+        editingTemplateId = ds.id;
+        $('saveTemplateBtn').textContent = 'बदलाव सुरक्षित करें';
+      };
+
+      const remove = document.createElement('button');
+      remove.className = 'btn btn2';
+      remove.textContent = 'हटाएँ';
+
+      remove.onclick = async() => {
+        if (!confirm('क्या आप यह संदेश हटाना चाहते हैं?')) return;
+
+        await deleteDoc(doc(db,'quickMessages',ds.id));
+        await loadTemplates();
+      };
+
+      card.append(title,category,body,edit,remove);
+      host.appendChild(card);
+    });
+
+  } catch(e) {
+    console.error(e);
+    host.textContent = 'तैयार संदेश लोड नहीं हुए।';
+  }
+}
+
+$('saveTemplateBtn').onclick = async() => {
+  try {
+    if (!(await isAdmin())) throw Error('Admin Login आवश्यक है');
+
+    const data = {
+      category:$('templateCategory').value,
+      title:$('templateTitle').value.trim(),
+      text:$('templateText').value.trim(),
+      price:$('templatePrice').value.trim(),
+      link:$('templateLink').value.trim(),
+      updatedAt:serverTimestamp()
+    };
+
+    if (!data.title || !data.text) {
+      throw Error('शीर्षक और संदेश लिखना आवश्यक है।');
+    }
+
+    if (editingTemplateId) {
+      await updateDoc(
+        doc(db,'quickMessages',editingTemplateId),
+        data
+      );
+
+      editingTemplateId = null;
+      $('saveTemplateBtn').textContent =
+        'तैयार संदेश सुरक्षित करें';
+
+    } else {
+      data.createdAt = serverTimestamp();
+      await addDoc(collection(db,'quickMessages'),data);
+    }
+
+    $('templateTitle').value = '';
+    $('templateText').value = '';
+    $('templatePrice').value = '';
+    $('templateLink').value = '';
+
+    showMessage(
+      $('templateMessage'),
+      'संदेश सुरक्षित हो गया।'
+    );
+
+    await loadTemplates();
+
+  } catch(e) {
+    console.error(e);
+    showMessage(
+      $('templateMessage'),
+      e.message||'संदेश सुरक्षित नहीं हुआ।'
+    );
+  }
+};
+
+// ज्योतिषी के लिए तैयार संदेश
+async function showChatTemplates(panel,chatId,role) {
+  const host = panel.querySelector('#chatTemplateOptions');
+  if (!host) return;
+
+  host.innerHTML = '';
+
+  try {
+    const snap = await getDocs(collection(db,'quickMessages'));
+
+    const select = document.createElement('select');
+    select.className = 'admin-field';
+
+    const first = document.createElement('option');
+    first.value = '';
+    first.textContent = 'तैयार संदेश चुनें';
+    select.appendChild(first);
+
+    snap.forEach(ds => {
+      const d = ds.data();
+      const opt = document.createElement('option');
+
+      opt.value = ds.id;
+      opt.textContent = (d.category||'')+' - '+(d.title||'');
+
+      select.appendChild(opt);
+    });
+
+    const send = document.createElement('button');
+    send.className = 'btn';
+    send.textContent = 'चुना हुआ संदेश तैयार करें';
+
+    send.onclick = async() => {
+      try {
+        if (!select.value) {
+          alert('पहले संदेश चुनें।');
+          return;
+        }
+
+        const ds = await getDoc(
+          doc(db,'quickMessages',select.value)
+        );
+
+        if (!ds.exists()) throw Error('संदेश उपलब्ध नहीं है।');
+
+        const d = ds.data();
+
+        const fullText = [
+          d.title,
+          d.text,
+          d.price ? 'मूल्य: '+d.price : ''
+        ].filter(Boolean).join('\n');
+
+        const chatInput = $('chatText');
+
+        if (chatInput) chatInput.value = fullText;
+
+        if (d.category === 'pujan' || d.category === 'ratna') {
+          const waText = encodeURIComponent(
+            'नमस्ते, मुझे '+d.title+' के संबंध में जानकारी चाहिए।\n'+
+            d.text+'\nमूल्य: '+(d.price||'जानकारी हेतु संपर्क करें')
+          );
+
+          const wa = document.createElement('a');
+          wa.href = 'https://wa.me/919201818189?text='+waText;
+          wa.target = '_blank';
+          wa.rel = 'noopener';
+          wa.className = 'btn';
+          wa.textContent = 'WhatsApp पर जानकारी लें';
+
+          host.appendChild(wa);
+        }
+
+        alert('संदेश Chat बॉक्स में तैयार है। भेजने से पहले जाँच लें।');
+
+      } catch(e) {
+        console.error(e);
+        alert('संदेश उपलब्ध नहीं है।');
+      }
+    };
+
+    host.append(select,send);
+
+  } catch(e) {
+    console.error(e);
+    host.textContent = 'तैयार संदेश उपलब्ध नहीं हैं।';
+  }
+}
+
+// ===============================
+// ADMIN - ALL CHATS
+// ===============================
+
+$('loadAllChatsBtn').onclick = loadAllChats;
+
+async function loadAllChats() {
+  const host = $('allChatsList');
+  host.innerHTML = 'Chat सूची लोड हो रही है...';
+
+  try {
+    if (!(await isAdmin())) {
+      throw Error('Admin Login आवश्यक है');
+    }
+
+    const snap = await getDocs(collection(db,'chats'));
+    host.innerHTML = '';
+
+    if (snap.empty) {
+      host.textContent = 'अभी कोई Chat उपलब्ध नहीं है।';
+      return;
+    }
+
+    snap.forEach(ds => {
+      const d = ds.data();
+      const card = document.createElement('div');
+      card.className = 'request-card';
+
+      const p = document.createElement('p');
+      p.textContent = 'आवेदन: '+(d.requestId||ds.id);
+
+      const status = document.createElement('p');
+      status.textContent = d.approved ? 'स्वीकृत' : 'स्वीकृत नहीं';
+
+      const open = document.createElement('button');
+      open.className = 'btn';
+      open.textContent = 'Chat देखें';
+      open.onclick = () => renderChat(ds.id,'admin');
+
+      card.append(p,status,open);
+      host.appendChild(card);
+    });
+
+  } catch(e) {
+    console.error(e);
+    host.textContent = 'Chat सूची लोड नहीं हुई।';
+  }
+}
+
+console.log('Disha Batao initialized.');
 </script>
 </body>
 </html>
