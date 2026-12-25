@@ -240,8 +240,30 @@ footer strong{color:#edc66f}
 <h3 style="color:#f4d58e;">ज्योतिषी प्रबंधन</h3>
 
 <div id="astrologerManagement" style="text-align:left;margin:15px 0;">
-  <p>यहाँ ज्योतिषियों की सूची और उनके कार्य प्रबंधन की सुविधा होगी।</p>
-</div>
+  <h4>नया ज्योतिषी जोड़ें</h4>
+
+<input id="astroName" type="text"
+placeholder="ज्योतिषी का पूरा नाम"
+style="width:100%;padding:12px;margin:8px 0;">
+
+<input id="astroEmail" type="email"
+placeholder="ज्योतिषी का ईमेल"
+style="width:100%;padding:12px;margin:8px 0;">
+
+<input id="astroPassword" type="password"
+placeholder="अस्थायी पासवर्ड"
+style="width:100%;padding:12px;margin:8px 0;">
+
+<input id="astroSpecialty" type="text"
+placeholder="विशेषज्ञता (जैसे विवाह, जन्म कुंडली)"
+style="width:100%;padding:12px;margin:8px 0;">
+
+<button id="addAstrologerBtn" class="btn" type="button">
+ज्योतिषी जोड़ें
+</button>
+
+<p id="astroMessage"></p>
+<div id="astrologerList"></div>
 <div id="adminRequests" style="text-align:left;margin-top:20px;">
   <div id="requestResults" style="margin:15px 0;text-align:left;"></div>
   <button id="adminLogoutBtn" class="btn" type="button">
