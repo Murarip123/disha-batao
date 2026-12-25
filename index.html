@@ -587,6 +587,47 @@ status.addEventListener("change", async () => {
 });
 
 card.appendChild(status);
+     // Admin टिप्पणी
+const noteBox = document.createElement("textarea");
+noteBox.placeholder = "इस आवेदन पर अपनी टिप्पणी लिखें";
+noteBox.value = data.adminNote || "";
+noteBox.style.cssText = "width:100%;padding:12px;margin-top:12px;";
+
+const saveNote = document.createElement("button");
+saveNote.textContent = "टिप्पणी सुरक्षित करें";
+saveNote.className = "btn";
+
+saveNote.addEventListener("click", async () => {
+  try {
+    await updateDoc(
+      doc(db, collectionName, documentSnap.id),
+      { adminNote: noteBox.value.trim() }
+    );
+    alert("टिप्पणी सुरक्षित हो गई।");
+  } catch (error) {
+    alert("टिप्पणी सुरक्षित नहीं हुई।");
+    console.error(error);
+  }
+});
+
+card.appendChild(noteBox);
+card.appendChild(saveNote);
+
+// WhatsApp संपर्क
+if (data.mobile) {
+  const phone = String(data.mobile).replace(/\D/g, "");
+  const fullPhone = phone.length === 10 ? "91" + phone : phone;
+
+  const whatsapp = document.createElement("a");
+  whatsapp.href = "https://wa.me/" + fullPhone;
+  whatsapp.target = "_blank";
+  whatsapp.textContent = "WhatsApp पर संपर्क करें";
+  whatsapp.className = "btn";
+  whatsapp.style.display = "inline-block";
+  whatsapp.style.marginTop = "12px";
+
+  card.appendChild(whatsapp);
+}
       resultBox.appendChild(card);
     });
 
