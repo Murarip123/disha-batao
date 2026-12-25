@@ -285,6 +285,7 @@ Mantra Vaidik Seva<br>
   getAuth,
   signInWithEmailAndPassword,
   onAuthStateChanged,
+  createUserWithEmailAndPassword,
   signOut
 } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
 
@@ -318,6 +319,8 @@ serverTimestamp
   const app = initializeApp(firebaseConfig);
  const auth = getAuth(app);
 const db = getFirestore(app);
+const astrologerApp = initializeApp(firebaseConfig, "astrologerCreator");
+const astrologerAuth = getAuth(astrologerApp);
  document.getElementById("adminLoginBtn").addEventListener("click", async () => {
   const email = document.getElementById("adminEmail").value.trim();
   const password = document.getElementById("adminPassword").value;
