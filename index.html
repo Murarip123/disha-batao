@@ -521,6 +521,73 @@ document.getElementById("consultForm").addEventListener("submit", async function
   }
 });
 
+// Admin Dashboard: आवेदन देखने की सुविधा
+
+async function showApplications(collectionName, title) {
+  const resultBox = document.getElementById("requestResults");
+
+  resultBox.textContent = title + " लोड हो रहे हैं...";
+
+  try {
+    if (!auth.currentUser) {
+      resultBox.textContent = "कृपया Admin Login करें।";
+      return;
+    }
+
+    const snapshot = await getDocs(collection(db, collectionName));
+
+    resultBox.innerHTML = "";
+
+    if (snapshot.empty) {
+      resultBox.textContent = "अभी कोई आवेदन प्राप्त नहीं हुआ है।";
+      return;
+    }
+
+    snapshot.forEach((documentSnap) => {
+      const data = documentSnap.data();
+
+      const card = document.createElement("div");
+      card.style.cssText =
+        "background:#102747;border:1px solid #d6ad58;border-radius:12px;padding:15px;margin:12px 0;color:white;";
+
+      const heading = document.createElement("h3");
+      heading.style.color = "#f4d58e";
+      heading.textContent = title;
+      card.appendChild(heading);
+
+      Object.entries(data).forEach(([key, value]) => {
+        if (key === "createdAt") return;
+
+        const line = document.createElement("p");
+        line.style.cssText = "margin:7px 0;overflow-wrap:anywhere;";
+        line.textContent = key + " : " + String(value ?? "");
+        card.appendChild(line);
+      });
+
+      resultBox.appendChild(card);
+    });
+
+  } catch (error) {
+    console.error(error);
+    resultBox.textContent =
+      "आवेदन लोड नहीं हुए। Firestore Rules या Login की अनुमति जाँचनी होगी।";
+  }
+}
+
+// तीनों आवेदन देखने के बटन
+
+document.getElementById("loadKundliBtn").addEventListener("click", () => {
+  showApplications("kundliRequests", "जन्म कुंडली आवेदन");
+});
+
+document.getElementById("loadMatchBtn").addEventListener("click", () => {
+  showApplications("matchRequests", "विवाह मिलान आवेदन");
+});
+
+document.getElementById("loadConsultBtn").addEventListener("click", () => {
+  showApplications("consultRequests", "ज्योतिषीय परामर्श आवेदन");
+});
+
 </script>
 </body>
 </html>
